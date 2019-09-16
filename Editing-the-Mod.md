@@ -13,9 +13,11 @@ _This page is currently a draft, and is not guaranteed to be correct or up to da
 
 ## Hello, World
 
-You can make freely make any edits you'd like directly into your (local) copy of the mod. This will _not_ affect any other users, but you _will_ need to revert the changes to play normally (or uninstall and re-install the mod) for now. As an example, let's make a small edit, and make `Luke Skywalker` a _speed 3_ hero, instead of _speed 2_.
+You can make freely make any edits you'd like directly into your (local) copy of a saved game using the mod. This will _not_ affect any other users, and will not overwrite the public version of the mod - only your current local saved game. As an example, let's make a small edit, and make `Luke Skywalker` a _speed 3_ hero, instead of _speed 2_.
 
-First, open `Global.-1.ttslua`. This has global script information, including stats and models for every unit and card in the game, currently. Using the "find function" (i.e. CTRL-F, or similar), find the following line:
+First, start Table Top Simulator - Star Wars Legion, and immediately save (using "Save & Load"), and then **load that saved game**.
+
+Next, open Atom, and edit the file `Global.-1.ttslua`. This has global script information, including stats and models for every unit and card in the game, currently. Using the "find function" (i.e. CTRL-F, or similar), find the following line:
 
 ```
 unitInfo.lukeSkywalker = {}
@@ -27,6 +29,29 @@ A few lines lower, you will see:
 unitInfo.lukeSkywalker.selectedSpeed = 2
 ```
 
-Change that `2` to a `3`, and then save (i.e. CTRL-S, or similar). Back in the mod, you should see that reflected!
+Change that `2` to a `3`, and then save (i.e. CTRL-S, or similar). Then save your changes to the mod:
 
-![An example of the change](https://user-images.githubusercontent.com/168174/64983232-e87fb400-d874-11e9-8db2-4c7b596efa41.png)
+![Save and Play](https://user-images.githubusercontent.com/168174/64985956-e28cd180-d87a-11e9-81a1-506251d43f40.png)
+
+Back in the mod, you should see that reflected!
+
+![An example of the change](https://user-images.githubusercontent.com/168174/64986359-ad34b380-d87b-11e9-847e-aabf85c46068.png)
+
+# References
+
+## Installed Mod on Disk
+
+Depending on your OS, the cached/installed version of the mod is either in
+
+* Linux/OSX: `/home/$USER/My Games/Tabletop Simulator/Mods/`
+* Windows: `C:\Users\$USER\Documents\My Games\Tabletop Simulator\Mods\`
+
+On [Steam, the Legion TTS Mod][0] is ID#`1159576143`, so the files we are interested in are here:
+
+```
+Mods
+└── Workshop
+    ├── 1159576143.json
+```
+
+[0]: https://steamcommunity.com/sharedfiles/filedetails/?id=1159576143
