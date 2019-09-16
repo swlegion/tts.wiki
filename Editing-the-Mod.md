@@ -55,3 +55,12 @@ Mods
 ```
 
 [0]: https://steamcommunity.com/sharedfiles/filedetails/?id=1159576143
+
+## "Live" Mod (Editing with the Atom Editor)
+
+Depending on your OS, the temporary copy of the mod is in a local temporary folder.
+
+* Linus/OSX: TBD
+* Windows: `C:\Users\$USER\AppData\Local\Temp\TabletopSimulator\Tabletop Simulator Lua\`
+
+The various `*.ttslua` files are the different scripts that are part of the mod. At the time of this writing, it is not supported to _rename_ any of these files, even if they are completely mysteriously named (e.g. `.99f1c8.ttslua`), so we will be relying on comments and documentation for now.
