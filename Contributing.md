@@ -12,20 +12,22 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 ## Requirements
 
 * Install [Git][2]. Optionally, the [Github Desktop Client][3] can be useful.
-* Install [Node and NPM][4].
 
 [2]: https://git-scm.com/
 [3]: https://desktop.github.com/
-[4]: https://nodejs.org/en/download/
 
-## Syncing to the Mod
+# Resources
 
-We intend to have a more automated process in the future, but for now we provide helper commands:
+* [TTSCarcassonne][]: A mod that has seemingly pretty good practices in terms of being hosted on GitHub.
+* [Programming in Lua First Edition][LUA-1ST]
+* [Learn Lua in 15 Minutes][LUA-IN-15]
+* [TTS Lua Code Snippets][TTS-CODE-SNIPPETS]: Some code snippets that demonstrate various functions/calls for TTS.
+* [Inluded Standard Libraries][STD-LIBS]: A list of which standard Lua libraries are supported within TTS.
+* [Introduction to TTS Terminology][INTRO-TTS]: All events/classes/functions specific to TTS' Lua scripting.
 
-```
-# Overwrites src/lua with the scripts from the currently executing mod/save file.
-$ npm run read
-
-# Overwrites the currently executing mod/save file with the files in src/lua.
-$ npm run write
-```
+[TTSCarcassonne]: https://github.com/DinnerBuffet/TTSCarcassonne
+[LUA-1ST]: https://www.lua.org/pil/contents.html
+[LUA-IN-15]: http://tylerneylon.com/a/learn-lua/
+[TTS-CODE-SNIPPETS]: https://steamcommunity.com/sharedfiles/filedetails/?id=724540431
+[STD-LIBS]: https://api.tabletopsimulator.com/
+[INTRO-TTS]: https://api.tabletopsimulator.com/intro/
