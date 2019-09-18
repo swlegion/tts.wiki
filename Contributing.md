@@ -12,9 +12,32 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 ## Requirements
 
 * Install [Git][2]. Optionally, the [Github Desktop Client][3] can be useful.
+* Create a [GithHub Account][4].
+* `Fork` this repository, and then `Clone` to your computer.
 
 [2]: https://git-scm.com/
 [3]: https://desktop.github.com/
+[4]: https://github.com/join
+
+## Source Control
+
+_Currently this repository is **not** the source of truth, and is merely a mirror of a (potentially outdated) copy of the mod. In the future, this will become the source of truth, and every change to the mod will be reflected (and uploaded) here before Steam. Additionally, some Lua scripts are only reflected in the mod JSON file, and not as a `.ttslua` file._
+
+When developing, it is recommended to make a symbolic link between your `Tabletop Simulator > Saves` folder, and the current GitHub repository. For example, on Windows, something like this:
+
+```
+mklink /J \
+  "C:\Users\$USER\Documents\My Games\Tabletop Simulator\Saves\StarWarsLegionDev" \
+  "C:\Users\$USER\Documents\GitHub\swlegion-tts-mod"
+```
+
+Then you will be able to load (and edit) the mod directly from within Tabletop Simulator:
+
+![A new folder exists!](https://user-images.githubusercontent.com/168174/65109517-240da180-d98d-11e9-9a06-56f577d1a4ad.png)
+
+Navigate to the `mod` sub-folder, and you should see this:
+
+![Opening the mod from Git](https://user-images.githubusercontent.com/168174/65109514-23750b00-d98d-11e9-8c42-851be3c58707.png)
 
 # Resources
 
