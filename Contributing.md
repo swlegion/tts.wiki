@@ -18,7 +18,7 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 
 # Resources
 
-* [TTSCarcassonne][]: A mod that has seemingly pretty good practices in terms of being hosted on GitHub.
+* [TTSCarcassonne][]: A mod that has good practices in terms of being hosted on GitHub.
 * [Programming in Lua First Edition][LUA-1ST]
 * [Learn Lua in 15 Minutes][LUA-IN-15]
 * [TTS Lua Code Snippets][TTS-CODE-SNIPPETS]: Some code snippets that demonstrate various functions/calls for TTS.
