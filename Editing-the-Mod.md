@@ -39,6 +39,27 @@ Back in the mod, you should see that reflected!
 
 # References
 
+## Location of Scripts
+
+Table Top Simulator has a few different places where Lua script can be embedded.
+
+### Global
+
+There is a [Global][] script that is executed when the mod is loaded.
+
+Currently, this contains all of the data bank of units, cards, miniature templates, and a bit more.
+
+[Global]: https://api.tabletopsimulator.com/intro/#global-script
+
+### Objects
+
+There are [Object][] scripts that are optionally assigned per loaded object in the session.
+
+These scripts are often [assigned][setLuaScript] via `<Object>.setLuaScript("<Script Contents>")`, and only executed once - when the object is spawned in for the first time. Calling this method again after the object is loaded does nothing, and the [documentation][setLuaScript] states this will "be used rarely", though it's not clear what the alternative is or what "rarely" means (it is currently used a lot in the mod).
+
+[Object]: https://api.tabletopsimulator.com/intro/#global-script
+[setLuaScript]: http://berserk-games.com/knowledgebase/object/
+
 ## Installed Mod on Disk
 
 Depending on your OS, the cached/installed version of the mod is either in
@@ -56,11 +77,3 @@ Mods
 
 [0]: https://steamcommunity.com/sharedfiles/filedetails/?id=1159576143
 
-## "Live" Mod (Editing with the Atom Editor)
-
-Depending on your OS, the temporary copy of the mod is in a local temporary folder.
-
-* Linus/OSX: TBD
-* Windows: `C:\Users\$USER\AppData\Local\Temp\TabletopSimulator\Tabletop Simulator Lua\`
-
-The various `*.ttslua` files are the different scripts that are part of the mod. At the time of this writing, it is not supported to _rename_ any of these files, even if they are completely mysteriously named (e.g. `.99f1c8.ttslua`), so we will be relying on comments and documentation for now.
