@@ -42,6 +42,7 @@ Navigate to the `mod` sub-folder, and you should see this:
 # Resources
 
 * [Beginners Guide to TTS Scripting][BEGINNERS]
+* [Intermediate Guide to TTS Scripting][INTERMEDIATE]
 * [TTSCarcassonne][]: A mod that has good practices in terms of being hosted on GitHub.
 * [Programming in Lua First Edition][LUA-1ST]
 * [Learn Lua in 15 Minutes][LUA-IN-15]
@@ -52,6 +53,7 @@ Navigate to the `mod` sub-folder, and you should see this:
 * [Introduction to TTS Terminology][INTRO-TTS]: All events/classes/functions specific to TTS' Lua scripting.
 
 [BEGINNERS]: https://steamcommunity.com/sharedfiles/filedetails/?id=714904631
+[INTERMEDIATE]: https://steamcommunity.com/sharedfiles/filedetails/?id=879449506
 [TTSCarcassonne]: https://github.com/DinnerBuffet/TTSCarcassonne
 [LUA-1ST]: https://www.lua.org/pil/contents.html
 [LUA-IN-15]: http://tylerneylon.com/a/learn-lua/
