@@ -44,13 +44,17 @@ Navigate to the `mod` sub-folder, and you should see this:
 * [TTSCarcassonne][]: A mod that has good practices in terms of being hosted on GitHub.
 * [Programming in Lua First Edition][LUA-1ST]
 * [Learn Lua in 15 Minutes][LUA-IN-15]
+* [Moonsharp][]: The interpreter that executes the Lua code within TTS.
 * [TTS Lua Code Snippets][TTS-CODE-SNIPPETS]: Some code snippets that demonstrate various functions/calls for TTS.
+* [TTS Scripting Forums][TTS-FORUMS]: Scripting Forum for TTS.
 * [Inluded Standard Libraries][STD-LIBS]: A list of which standard Lua libraries are supported within TTS.
 * [Introduction to TTS Terminology][INTRO-TTS]: All events/classes/functions specific to TTS' Lua scripting.
 
 [TTSCarcassonne]: https://github.com/DinnerBuffet/TTSCarcassonne
 [LUA-1ST]: https://www.lua.org/pil/contents.html
 [LUA-IN-15]: http://tylerneylon.com/a/learn-lua/
+[Moonsharp]: http://www.moonsharp.org/
 [TTS-CODE-SNIPPETS]: https://steamcommunity.com/sharedfiles/filedetails/?id=724540431
+[TTS-FORUMS]: http://www.berserk-games.com/forums/forumdisplay.php?28-Scripting
 [STD-LIBS]: https://api.tabletopsimulator.com/
 [INTRO-TTS]: https://api.tabletopsimulator.com/intro/
