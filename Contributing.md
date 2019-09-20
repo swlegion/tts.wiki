@@ -47,7 +47,7 @@ Navigate to the `mod` sub-folder, and you should see this:
 * [Programming in Lua First Edition][LUA-1ST]
 * [Learn Lua in 15 Minutes][LUA-IN-15]
 * [Moonsharp][]: The interpreter that executes the Lua code within TTS.
-* [TTS Lua Code Snippets][TTS-CODE-SNIPPETS]: Some code snippets that demonstrate various functions/calls for TTS.
+* [TTS Lua Code Snippets][TTS-CODE-SNIPPETS]: Code snippets that demonstrate various functions/calls for TTS.
 * [TTS Scripting Forums][TTS-FORUMS]: Scripting Forum for TTS.
 * [Inluded Standard Libraries][STD-LIBS]: A list of which standard Lua libraries are supported within TTS.
 * [Introduction to TTS Terminology][INTRO-TTS]: All events/classes/functions specific to TTS' Lua scripting.
