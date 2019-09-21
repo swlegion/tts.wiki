@@ -1,6 +1,6 @@
 _WIP: [From a video](https://drive.google.com/file/d/1Ea3M_L5-zULUVD2zAT75IomxfxxBawyI/view) he made for us._
 
-_There is some additional context and commentary added the developer team below, so this is not all strictly from Tieren's video._
+_There is some additional context and commentary added the developer team below, so this is not all strictly from Tieren's video. We will keep this FAQ up until we are able to make enough other more specific Wiki pages and this FAQ page is no longer needed._
 
 #### What is your workflow today for developing? A bunch of save files? Google drive?
 
