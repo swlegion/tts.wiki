@@ -83,28 +83,86 @@ _Note that given that Krennic is a single model, this is a bit simpler. Somethin
 
 It's worth mentioning that "Save & Play" _only_ updates the _scripts_ from the previously saved file, not the state of the table (new models, moved models, etc). To be able to update both, you'll need to save (and load) the game again (with the table in the state you want), load the scripts, edit the scripts, and _then_ use the "Save & Play" functionality to update the scripts.
 
+(Tieren did not cover 3D modeling, as that also is not as urgent to cover, right now)
+
 #### How do you upload assets? Is there a batch mechanism, or is just one at a time?
 
-_TBD_
+Let's say we just made a new unit.
+
+Tieren will go to (in TTS) `Objects > Components > Custom > Model`.
+
+![](https://user-images.githubusercontent.com/168174/65378536-9244b380-dc6e-11e9-87b2-9c94a33e7c20.png)
+
+![](https://user-images.githubusercontent.com/168174/65378545-af798200-dc6e-11e9-8712-5967346dfbb1.png)
+
+... and set the Model (3D Model `.obj` file). You can choose one of two options, `Cloud` or `Local`:
+
+![](https://user-images.githubusercontent.com/168174/65378563-d9cb3f80-dc6e-11e9-9e20-4ca9e68be95c.png)
+
+You can use `Local` to locally try out different models/poses - it's faster for trying stuff out, etc, but ultimately `Cloud` is necessary in order for the save file (and ultimately the mod) to be accessible by other players. He then adds a texture (a `.png` or `.jpg` file - TTS forums notes that `.jpg` is highly recommended to reduce RAM usage).
+
+... all of this ultimately is not necessary (outside of trying things out), since what actual models are loaded and created are handled via scripts (conditionally). Tieren uses `Modding > Cloud Manager` to do batch uploads:
+
+![](https://user-images.githubusercontent.com/168174/65378595-71309280-dc6f-11e9-89e7-379e8d56758b.png)
+
+... and uses `Upload All Local Files`:
+
+![](https://user-images.githubusercontent.com/168174/65378599-873e5300-dc6f-11e9-8a82-e3f4ef4bc445.png)
+
+... which converts all files pointing to local files (`file://` URL schemes) to a cloud-based address, re-saving the file with all of the models pointing to a steam cloud URL. Most of the assets are accessible via just downloading the asset via a web browser (or another tool). He then goes to the global script, and inputs the URLs:
+
+![](https://user-images.githubusercontent.com/168174/65378618-da180a80-dc6f-11e9-9ddd-c43fef97be4d.png)
+
+_NOTE: We might want to introduce checks in the GitHub process to ensure no local URLs are uploaded on accident!_
+
+The `mesh` is the model, the `collider` is the base (same for all bases of a similar unit, for example B2 Super Battle Droids and Director Krennic have the same collider), and red/blue is the texture, the scale, and the name of the model.
+
+##### Cards
+
+When it comes to the _map_ and _cards_, they are hidden underneath the computer display:
+
+![](https://user-images.githubusercontent.com/168174/65378635-2c592b80-dc70-11e9-87eb-9ee78604ad08.png)
+
+For adding a new card, go to `Objects > Components > Custom > Deck`, and choose an image that represents a "sheet of cards" (minimum size is 2x2):
+
+![](https://user-images.githubusercontent.com/168174/65378660-835f0080-dc70-11e9-9c35-abf8584ceebe.png)
+
+A similar process is used for all the different "decks" of cards (units, upgrades, battle cards, etc).
+
+##### Maps
+
+To change what maps are currently in rotation/accessible, they just need to be removed/modified in the hidden decks:
+
+![](https://user-images.githubusercontent.com/168174/65378679-e2bd1080-dc70-11e9-94e4-ac14f7fb42c8.png)
 
 #### How do you determine when static assets need to be updated or fixed (i.e. dead link)?
 
-_TBD_
+There was a crash a while ago where an accident caused the cloud drive to be affected, and the cloud drive was completely wiped out, and they all became dead links. One tedious way is re-uploading everything, and changing _all_ the links in the `.ttslua` files to point to the newly uploaded links.
+
+_We should consider a process that validates all links are valid._
+
+There is another way. If you go `Tabletop Simulator > Saves` (on your local PC), and look at the most recent `.json` save file for the game/mod, you can open up the entire JSON file (say with Atom). It is a giant file with literally _everything_, and this is the file that will be shared and accessed on GitHub. For example, what if the `Dodge Token` link is dead - you can search in the JSON file for it, and just upload a new token URL, and replace it directly in the JSON file - as well.
+
+_Tieren notes there are some user-made maps that still have dead data/links._
 
 #### What is the advantage/purpose of assets as part of the mod versus uploaded assets?
 
-_TBD_
+Nothing specific here - it looks like uploaded assets is just a better/more scaleable way in any case.
 
 #### How do you test the mod generally? Is there a testing plan of any sort already?
 
-_TBD_
+Not really, that's the short answer - whenever anything is added, there is just as much testing/fiddling as possible.
+
+
 
 #### How do you edit scripts for things like the objective token stack?
 
 A lot of the scripts are on the physical objects themselves, and not in `Global.-1.ttslua`, and are sometimes hidden:
 
 ![](https://user-images.githubusercontent.com/168174/65378147-915d5300-dc69-11e9-9f08-bac1dc9b1257.png)
+
 ![](https://user-images.githubusercontent.com/168174/65378148-91f5e980-dc69-11e9-8579-ad503f36a869.png)
+
 ![](https://user-images.githubusercontent.com/168174/65378149-91f5e980-dc69-11e9-9966-22782a9f82b6.png)
 
 For example, the Red-Player list builder (the last of the three images above), has its own script:
@@ -170,8 +228,14 @@ It's worth mentioning a lot of the locked/hidden objects can use the `Gizmo -> M
 
 #### Until we all use GitHub, what is the best way for us to contribute and stay in sync?
 
-_TBD_
+This has been mostly addressed elsewhere - I think we are on the right track.
 
 #### How are community contributed content, such as maps or terrain, added to the mod?
 
-_TBD_
+Adding terrain is pretty easy. You add the model, and throw it in the bag, and save the mod:
+
+![](https://user-images.githubusercontent.com/168174/65378771-48f66300-dc72-11e9-8909-3b2648af8f8e.png)
+
+As far as custom terrain as part of a map, it is also automatically saved/included in the map cartridge:
+
+![](https://user-images.githubusercontent.com/168174/65378799-9377df80-dc72-11e9-9796-40be8c781e00.png)
