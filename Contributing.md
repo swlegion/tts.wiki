@@ -51,6 +51,7 @@ Navigate to the `mod` sub-folder, and you should see this:
 * [TTS Scripting Forums][TTS-FORUMS]: Scripting Forum for TTS.
 * [Inluded Standard Libraries][STD-LIBS]: A list of which standard Lua libraries are supported within TTS.
 * [Introduction to TTS Terminology][INTRO-TTS]: All events/classes/functions specific to TTS' Lua scripting.
+* [TTS Lua Extractor][LUA-EXTRACTOR]
 
 [BEGINNERS]: https://steamcommunity.com/sharedfiles/filedetails/?id=714904631
 [INTERMEDIATE]: https://steamcommunity.com/sharedfiles/filedetails/?id=879449506
@@ -62,3 +63,4 @@ Navigate to the `mod` sub-folder, and you should see this:
 [TTS-FORUMS]: http://www.berserk-games.com/forums/forumdisplay.php?28-Scripting
 [STD-LIBS]: https://api.tabletopsimulator.com/
 [INTRO-TTS]: https://api.tabletopsimulator.com/intro/
+[LUA-EXTRACTOR]: https://github.com/KarateSnoopy/TTSLuaExtractor
