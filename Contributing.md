@@ -14,7 +14,7 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 [0]: https://github.com/swlegion/tts/wiki/Editing-the-Mod
 [1]: https://help.github.com/en/articles/set-up-git
 
-## Requirements
+# Requirements
 
 * Install [Git][2]. Optionally, the [Github Desktop Client][3] can be useful.
 * Create a [GithHub Account][4].
@@ -24,7 +24,7 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 [3]: https://desktop.github.com/
 [4]: https://github.com/join
 
-## Sending a GitHub Pull Request
+# Sending a GitHub Pull Request
 Sending pull requests on GitHub is the preferred method for receiving contributions. The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
 
 **1. Fork swlegion/tts on GitHub**
