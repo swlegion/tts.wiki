@@ -1,5 +1,10 @@
 _This page is currently a draft, and is not guaranteed to be correct or up to date._
 
+Contributions to the mod are welcome! The goal here is to make contributions clear, make sure there is a trail for where the code has come from, and most importantly, to give credit where credit is due!
+
+# Coding Style
+We have our own coding style guide that informs contributors on various coding approaches. Please review the Coding Style documentation for particular coding patterns.
+
 # Getting Started
 
 To _contribute_ changes to the mod (i.e. not just [local edits][0]), you must install additional tools to be able to _checkout_ a _copy_ (called a "fork") of this project, make edits, and then send them for review to be merged back into the project, and later released to the general public.
@@ -19,7 +24,128 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 [3]: https://desktop.github.com/
 [4]: https://github.com/join
 
-## Source Control
+# Sending a GitHub Pull Request
+Sending pull requests on GitHub is the preferred method for receiving contributions. The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
+
+**1. Fork swlegion/tts on GitHub**
+
+**2. Make a local clone of your fork**
+
+   ```
+   git clone git@github.com:my-account/tts.git
+   cd tts
+   ```
+
+**3. Add swlegion/tts as a git remote**
+
+   ```
+   git remote add origin https://github.com/swlegion/tts.git
+   ```
+
+**4. Create new branch in your clone**
+
+   **Note:** _A branch should have one purpose. For example, "Fix bug X," or "Add feature Y". Multiple unrelated fixes and/or features should be isolated into separate branches._
+
+   If you're working on a bug fix, create your branch from the oldest **supported** main release branch that contains the bug. See [Which Branch?](https://github.com/swlegion/tts/wiki/which-branch)
+
+   ```
+   git fetch origin
+   git checkout -b fix-broken-thing origin/release-x
+   ```
+    
+   If you're working on a feature, create your branch from the develop branch.
+   
+   ```
+   git fetch origin
+   git checkout -b add-cool-feature origin/develop
+   ```
+
+**5. Edit and commit changes to your branch**
+
+   ```
+   vim path/to/file1 path/to/file2
+   git diff
+   git add path/to/file1 path/to/file2
+   git commit
+   ```
+
+   Write a short, descriptive commit title and a longer commit message if necessary.
+   
+   **Note:** If your change fixes a bug or implements a feature already filed in the issue tracker, be sure to [reference the issue number](https://help.github.com/en/articles/closing-issues-using-keywords) in the commit message body.
+   
+   ```
+   Fix broken things in file1 and file2
+   Fixes #1234
+   ```
+
+   If you get stuck, there are many introductory Git resources on http://help.github.com.
+
+**6. Push your locally-committed changes to your GitHub fork**
+
+   ```
+   git push -u origin fix-broken-thing
+   ```
+	
+   or
+   
+   ```
+   git push -u origin add-cool-feature
+   ```
+	
+   **Note:** You may want to rebase before pushing to work out any potential conflicts:
+   
+   ```
+   git fetch origin
+   git rebase origin/2016.11 fix-broken-thing
+   git push -u origin fix-broken-thing
+   ```
+	
+   or
+   
+   ```
+   git fetch origin
+   git rebase origin/master add-cool-feature
+   git push -u origin add-cool-feature
+   ```
+
+**7. Find the branch on your GitHub fork**
+
+    https://github.com/my-account/tts/branches/fix-broken-thing
+	
+**8. Open a new pull request**
+
+   Click on Pull Request on the right near the top of the page,
+
+   https://github.com/my-account/tts/pull/new/fix-broken-thing
+
+   1. If your branch is a fix for a release branch, choose that as the base branch (e.g. 2016.11),
+
+      https://github.com/my-account/tts/compare/tts:2016.11...fix-broken-thing
+
+      If your branch is a feature, choose master as the base branch,
+
+      https://github.com/my-account/tts/compare/tts:master...add-cool-feature
+
+   1. Review that the proposed changes are what you expect
+
+   1. Write a descriptive comment. Include links to related issues (e.g. 'Fixes #31337.') in the comment field.
+
+   1. Click Create pull request.
+
+**9. Project members will review your pull request and automated tests will run on it.**
+
+   If you recognize any test failures as being related to your proposed changes or if a reviewer asks for modifications:
+
+   1. Make the new changes in your local clone on the same local branch.
+
+   1. Push the branch to GitHub again using the same commands as before.
+
+   1. New and updated commits will be added to the pull request automatically.
+
+   1. Feel free to add a comment to the discussion.
+
+
+# Source Control
 
 _Currently this repository is **not** the source of truth, and is merely a mirror of a (potentially outdated) copy of the mod. In the future, this will become the source of truth, and every change to the mod will be reflected (and uploaded) here before Steam. Additionally, some Lua scripts are only reflected in the mod JSON file, and not as a `.ttslua` file._
 
@@ -63,4 +189,4 @@ Navigate to the `mod` sub-folder, and you should see this:
 [TTS-FORUMS]: http://www.berserk-games.com/forums/forumdisplay.php?28-Scripting
 [STD-LIBS]: https://api.tabletopsimulator.com/
 [INTRO-TTS]: https://api.tabletopsimulator.com/intro/
-[LUA-EXTRACTOR]: https://github.com/KarateSnoopy/TTSLuaExtractor
+[LUA-EXTRACTOR]: https://github.com/KarateSnoopy/TTSLuaExtractor4
