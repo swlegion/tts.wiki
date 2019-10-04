@@ -38,8 +38,7 @@ You will also want to configure `git` to have some normalized white-space rules:
 
 ... and then:
 
-* Windows: `git config core.autocrlf true`
-* Mac or Linux: `git config  core.autocrlf input`
+* On Windows only: `git config core.autocrlf false`
 
 # Sending a GitHub Pull Request
 Sending pull requests on GitHub is the preferred method for receiving contributions. The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
