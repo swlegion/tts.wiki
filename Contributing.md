@@ -2,9 +2,6 @@ _This page is currently a draft, and is not guaranteed to be correct or up to da
 
 Contributions to the mod are welcome! The goal here is to make contributions clear, make sure there is a trail for where the code has come from, and most importantly, to give credit where credit is due!
 
-# Coding Style
-We have our own coding style guide that informs contributors on various coding approaches. Please review the Coding Style documentation for particular coding patterns.
-
 # Getting Started
 
 To _contribute_ changes to the mod (i.e. not just [local edits][0]), you must install additional tools to be able to _checkout_ a _copy_ (called a "fork") of this project, make edits, and then send them for review to be merged back into the project, and later released to the general public.
@@ -14,7 +11,7 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 [0]: https://github.com/swlegion/tts/wiki/Editing-the-Mod
 [1]: https://help.github.com/en/articles/set-up-git
 
-# Requirements
+## Installation
 
 * Install [Git][2]. Optionally, the [Github Desktop Client][3] can be useful.
 * Create a [GithHub Account][4].
@@ -23,6 +20,19 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 [2]: https://git-scm.com/
 [3]: https://desktop.github.com/
 [4]: https://github.com/join
+
+## Coding Style
+
+We have our own [coding style guide](https://github.com/swlegion/tts/wiki/Lua-Style-Guide) that informs contributors on various coding approaches. We may ask your to make minor edits to your contributions to conform with this style in order to have the final product look and feel more uniform.
+
+You will also want to configure `git` to have some normalized white-space rules:
+
+`git config --global core.whitespace trailing-space,space-before-tab,indent-with-non-tab`
+
+... and then:
+
+* Windows: `git config --global core.autocrlf true`
+* Mac or Linux: `git config --global core.autocrlf input`
 
 # Sending a GitHub Pull Request
 Sending pull requests on GitHub is the preferred method for receiving contributions. The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
