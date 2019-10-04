@@ -34,12 +34,12 @@ We have our own [coding style guide](https://github.com/swlegion/tts/wiki/Lua-St
 
 You will also want to configure `git` to have some normalized white-space rules:
 
-`git config --global core.whitespace trailing-space,space-before-tab,indent-with-non-tab`
+`git config core.whitespace trailing-space,space-before-tab,indent-with-non-tab`
 
 ... and then:
 
-* Windows: `git config --global core.autocrlf true`
-* Mac or Linux: `git config --global core.autocrlf input`
+* Windows: `git config core.autocrlf true`
+* Mac or Linux: `git config  core.autocrlf input`
 
 # Sending a GitHub Pull Request
 Sending pull requests on GitHub is the preferred method for receiving contributions. The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
