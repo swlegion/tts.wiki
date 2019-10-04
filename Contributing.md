@@ -14,8 +14,15 @@ If this is your first time ever using tools like "Git" or "GitHub", you may be i
 ## Installation
 
 * Install [Git][2]. Optionally, the [Github Desktop Client][3] can be useful.
+* Install [NodeJS](https://nodejs.org/en/download/).
 * Create a [GithHub Account][4].
 * `Fork` this repository, and then `Clone` to your computer.
+* Open a terminal, navigate to the new directory, and configure the developer environment:
+
+```bash
+$ cd tts
+$ npm install
+```
 
 [2]: https://git-scm.com/
 [3]: https://desktop.github.com/
