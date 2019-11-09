@@ -3,12 +3,12 @@
 * Image editing program (Photoshop)
 * Source Models
 
-Blender Armature file with 27mm base:
-50mm base:
-70mm base:
-100mm base:
-TX-225 Tank base:
-AAT Battle Tank base:
+Blender Armature file with 27mm base: (To upload)
+50mm base: (To upload)
+70mm base: (To upload)
+100mm base: (To upload)
+TX-225 Tank base: (To upload)
+AAT Battle Tank base: (To upload)
 
 Base texture:
 
