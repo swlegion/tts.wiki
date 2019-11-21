@@ -1,34 +1,53 @@
-_This page is currently a draft, and is not guaranteed to be correct or up to date._
+Contributing to the Table Top Simulator Mod is easy, but requires some pre-installed tools, and some basic knowledge of [Table Top Simulator][TTS], of [Git][GIT] and [GitHub][GIT-HUB], and sometimes [Lua][LUA], the scripting language used by Table Top Simulator. This article goes through contributing a simple change to the Mod. You may also be interested in the [resources](#resources) section to learn more about tools used.
 
-Contributions to the mod are welcome! The goal here is to make contributions clear, make sure there is a trail for where the code has come from, and most importantly, to give credit where credit is due!
+[TTS]: https://kb.tabletopsimulator.com/
+[GIT]: https://git-scm.com/
+[GIT-HUB]: https://github.com/
+[LUA]: https://www.lua.org/
 
 # Getting Started
 
-To _contribute_ changes to the mod (i.e. not just [local edits][0]), you must install additional tools to be able to _checkout_ a _copy_ (called a "fork") of this project, make edits, and then send them for review to be merged back into the project, and later released to the general public.
+* Install [Git][GIT]. Git is used for [source control][SOURCE-CONTROL] or version control for the mod.
+  * Alternatively, you could install the [GitHub Desktop App][GIT-HUB-APP]
+* Install a text editor. We recommend [Visual Studio Code][VS-CODE] or [Atom][ATOM], but you can use anything.
+* Install [Node][NODE]. Node is a JavaScript Virtual Machine we use to run various development tools and scripts.
+* Login or create a [GitHub][GIT-HUB] account. GitHub is where we host the source code for the mod.
 
-If this is your first time ever using tools like "Git" or "GitHub", you may be interested in this [GitHub help article][1].
+[SOURCE-CONTROL]: https://en.wikipedia.org/wiki/Version_control
+[GIT-HUB-APP]: https://desktop.github.com/
+[NODE]: https://nodejs.org/en/
+[VS-CODE]: https://code.visualstudio.com/
+[ATOM]: https://atom.io/
 
-[0]: https://github.com/swlegion/tts/wiki/Editing-the-Mod
-[1]: https://help.github.com/en/articles/set-up-git
+Once you have all the necessary tools installed and accounts created, navigate to https://github.com/swlegion/tts. You will need to [fork][FORK] a copy of the repository into your personal account. You will be [making edits](#making-edits) to your local copy of the mod (and it can't effect anyone else), so don't worry about making any mistakes.
 
-## Installation
+Then you will [clone][CLONE] a copy to your local PC. You will then be editing these files on your PC, and when you're ready, [proposing a change](#proposing-a-change) to the mainline repository (i.e. https://github.com/swlegion/tts).
 
-* Install [Git][2]. Optionally, the [Github Desktop Client][3] can be useful.
-* Install [NodeJS](https://nodejs.org/en/download/).
-* Create a [GithHub Account][4].
-* `Fork` this repository, and then `Clone` to your computer.
-* Open a terminal, navigate to the new directory, and configure the developer environment:
+[FORK]: https://help.github.com/en/github/getting-started-with-github/fork-a-repo
+[CLONE]: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository
+
+# Making Edits
+
+The mod is stored in a fairly complicated [JSON Format](https://github.com/swlegion/tts/wiki/Save-File-Format), that is non-intuitive to edit directly (it is possible, but highly recommended against). Depending on whether you are editing _scripting_, _assets_, or _both_, you will edit a few different ways. Ultimately the change will be folded back into the JSON file.
+
+## Scripting
+
+In the `mod/src` folder, there are copies of most (but not all) Lua scripts. For example, to give Han Solo `Speed: 3`:
+
+1. Open `mod/src/~global.lua`
+2. Find the line that states `unitInfo.hanSolo.selectedSpeed = 2`
+3. Modify that `2` to a `3`
+4. Save
+
+You will then use our NodeJS scripts to fold the changes back in. Open a command-prompt in the cloned repository:
 
 ```bash
-$ cd tts
-$ npm install
+$ npm run embed
 ```
 
-[2]: https://git-scm.com/
-[3]: https://desktop.github.com/
-[4]: https://github.com/join
+This process will edit `mod/StarWarsLegion.json`, by incorporating all of the `.lua` files (including your changes). If you ever need to do the reverse (extract Lua files from a JSON file), you can run `npm run extract`, instead.
 
-## Coding Style
+### Coding Style
 
 We have our own [coding style guide](https://github.com/swlegion/tts/wiki/Lua-Style-Guide) that informs contributors on various coding approaches. We may ask your to make minor edits to your contributions to conform with this style in order to have the final product look and feel more uniform.
 
@@ -40,8 +59,33 @@ You will also want to configure `git` to have some normalized white-space rules:
 
 * On Windows only: `git config core.autocrlf false`
 
-# Sending a GitHub Pull Request
-Sending pull requests on GitHub is the preferred method for receiving contributions. The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
+## Assets
+
+If you are moving things around physically on the map, adding or removing assets, or otherwise manipulating the mod in ways that do not require changes to Lua scripting, you will open the mod directly, make changes, and then save the game (overriding the save file in `mod/StarWarsLegion.json`). See [testing](#testing-and-saving-in-tts) for details.
+
+## Testing and Saving in TTS
+
+When developing, it is recommended to make a symbolic link between your `Tabletop Simulator > Saves` folder, and the current GitHub repository. For example, on Windows, something like this:
+
+```
+mklink /J \
+  "C:\Users\$USER\Documents\My Games\Tabletop Simulator\Saves\StarWarsLegionDev" \
+  "C:\Users\$USER\Documents\GitHub\swlegion-tts-mod"
+```
+
+Then you will be able to load (and edit) the mod directly from within Tabletop Simulator:
+
+![A new folder exists!](https://user-images.githubusercontent.com/168174/65109517-240da180-d98d-11e9-9a06-56f577d1a4ad.png)
+
+Navigate to the `mod` sub-folder, and you should see this:
+
+![Opening the mod from Git](https://user-images.githubusercontent.com/168174/65109514-23750b00-d98d-11e9-8c42-851be3c58707.png)
+
+# Proposing A Change
+
+Once you have made changes to the mod you would like to move into the main repository (e.g. to be incorporated, or merged), you will create and send a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request):
+
+The workflow advice below mirrors [GitHub's own guide](https://help.github.com/en/articles/fork-a-repo) and is well worth reading.
 
 **1. Fork swlegion/tts on GitHub**
 
@@ -161,25 +205,6 @@ Sending pull requests on GitHub is the preferred method for receiving contributi
    1. Feel free to add a comment to the discussion.
 
 
-# Source Control
-
-_Currently this repository is **not** the source of truth, and is merely a mirror of a (potentially outdated) copy of the mod. In the future, this will become the source of truth, and every change to the mod will be reflected (and uploaded) here before Steam. Additionally, some Lua scripts are only reflected in the mod JSON file, and not as a `.ttslua` file._
-
-When developing, it is recommended to make a symbolic link between your `Tabletop Simulator > Saves` folder, and the current GitHub repository. For example, on Windows, something like this:
-
-```
-mklink /J \
-  "C:\Users\$USER\Documents\My Games\Tabletop Simulator\Saves\StarWarsLegionDev" \
-  "C:\Users\$USER\Documents\GitHub\swlegion-tts-mod"
-```
-
-Then you will be able to load (and edit) the mod directly from within Tabletop Simulator:
-
-![A new folder exists!](https://user-images.githubusercontent.com/168174/65109517-240da180-d98d-11e9-9a06-56f577d1a4ad.png)
-
-Navigate to the `mod` sub-folder, and you should see this:
-
-![Opening the mod from Git](https://user-images.githubusercontent.com/168174/65109514-23750b00-d98d-11e9-8c42-851be3c58707.png)
 
 # Resources
 
