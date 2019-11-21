@@ -1,6 +1,6 @@
 This style guide contains a list of guidelines to follow for code changes to this project. It does not attempt to make arguments for the styles; its goal is to provide consistency across projects.
 
-## <a name='TOC'>Table of Contents</a>
+## Table of Contents
 
   1. [Documentation](#documentation)
   1. [Tables](#tables)
@@ -48,7 +48,7 @@ end
 
   - Prefer LDoc comments over the function that explain what the function does than inline comments inside the function that explain how it does it. Ideally, the implementation should be simple enough so that comments aren't needed. If the function grows complex, split it into multiple functions so that their names explain what each part does.
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 ## <a name='tables'>Tables</a>
 
@@ -118,7 +118,7 @@ end
     }
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 ## <a name='strings'>Strings</a>
 
@@ -171,7 +171,7 @@ end
       'fast.'
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='functions'>Functions</a>
@@ -229,7 +229,7 @@ end
     end
     ```
 
-  **[[⬆]](#TOC)**
+  **[[⬆]](#table-of-contents)**
 
 
 ## <a name='properties'>Properties</a>
@@ -265,7 +265,7 @@ end
     local isJedi = getProp('jedi')
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='variables'>Variables</a>
@@ -318,7 +318,7 @@ end
     end
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 ## <a name='variablescope'>Variable Scope</a>
   - Assign variables with the smallest possible scope.
@@ -447,7 +447,7 @@ end
     ```
 
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='blocks'>Blocks</a>
@@ -476,7 +476,7 @@ end
     end
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='whitespace'>Whitespace</a>
@@ -593,7 +593,7 @@ end
 
   - Delete unnecessary whitespace at the end of lines.
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 ## <a name='commas'>Commas</a>
 
@@ -622,7 +622,7 @@ end
     }
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='semicolons'>Semicolons</a>
@@ -640,7 +640,7 @@ end
     b = 2
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='type-coercion'>Type Casting & Coercion</a>
@@ -669,7 +669,7 @@ end
     local val = tonumber(inputValue)
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
 
 ## <a name='naming-conventions'>Naming Conventions</a>
@@ -730,7 +730,7 @@ end
     local me = Player({ name = 'Jack' })
     ```
 
-    **[[⬆]](#TOC)**
+    **[[⬆]](#table-of-contents)**
 
   - Use `is` or `has` for boolean-returning functions that are part of tables.
 
@@ -771,4 +771,4 @@ end
     and therefore should usually be factories (a function returning a new instance of a table)
     unless static (like utility libraries.)
 
-  **[[⬆]](#TOC)**
+  **[[⬆]](#table-of-contents)**
