@@ -32,7 +32,9 @@ The mod is stored in a fairly complicated [JSON Format](https://github.com/swleg
 
 ## Scripting
 
-In the `mod/src` folder, there are copies of most (but not all) Lua scripts. For example, to give Han Solo `Speed: 3`:
+In the `mod/src` folder, there are copies of most (but not all) Lua scripts.
+
+For example, to give Han Solo `Speed: 3`:
 
 1. Open `mod/src/~global.lua`
 2. Find the line that states `unitInfo.hanSolo.selectedSpeed = 2`
