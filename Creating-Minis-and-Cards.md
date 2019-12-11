@@ -82,6 +82,9 @@ Enter the card faces image into face field, back images to the back field and se
 
 If you are importing cards with different backs, select the unique backs option.
 
+The back card image for command cards are located here:
+[http://cloud-3.steamusercontent.com/ugc/923676470468121470/B601C237FC093688B758499B99CC87FDFE2FDD0F/](http://cloud-3.steamusercontent.com/ugc/923676470468121470/B601C237FC093688B758499B99CC87FDFE2FDD0F/)
+
 Once you've imported the cards, name each of the cards. Make sure the card names are accurate as they would be referred to via the code. Make sure the cards are properly capitalised as well. 
 
 Next open up the legion mod. Use the gizmo tool, located on the left toolbar to move the screen away. This is where all the cards and maps are stashed. 
