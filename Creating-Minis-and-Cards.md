@@ -71,6 +71,10 @@ You can have a minimum of 2 rows and 2 columns, and a maximum of 7 rows and 10 c
 ![](https://i.imgur.com/9lktgjn.png)
 ![](https://i.imgur.com/z6oWW34.jpg)
 
+The optimal size for the cards are as follows:
+* Upgrades: 242x377
+* Commands: 300x418
+
 Due to the lighting in TTS being abit too bright, the brightness of the cards have to be reduced by 25%. I use a curves filter shown below. 
 
 ![](https://i.imgur.com/1T9JAx8.png)
