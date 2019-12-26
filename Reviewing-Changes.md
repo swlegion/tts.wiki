@@ -11,9 +11,13 @@ git checkout -b nashjaee-fix-t21-models master
 git pull https://github.com/nashjaee/tts.git fix-t21-models
 ```
 
-This sets your local copy to the GitHub commit. When you're done reviewing/trying out the changes simply run:
+This sets your local copy to the GitHub commit.
+
+When you're done reviewing/trying out the changes simply run:
 
 ```bash
 # Returns to the master branch. You can also checkout another branch, of course.
 git checkout master
 ```
+
+It is highly preferred to always test out changes before approving.
