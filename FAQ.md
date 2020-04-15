@@ -35,7 +35,7 @@ See [I am able to create a list that is not legal](#i-am-able-to-create-a-list-t
 
 ## Some cards seem out of date (points, errata, etc)
 
-We don't have the resources to continuously scan/photoshop cards as they are changed.
+We don't have the resources to continuously acquire cards as they are changed.
 
 If you have an alternative card that is correct or can get one please [reach out to us](#how-may-i-contact-you).
 
