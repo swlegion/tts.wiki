@@ -1,0 +1,44 @@
+# Frequently Asked Questions
+
+## How do I play in Skrimish mode?
+
+We don't currently have a fully supported Skrimish mode.
+
+You can [turn on the grid](http://berserk-games.com/knowledgebase/setting-up-grids/) to make it easy to visualize a `3x3` play space on an existing mat, and the Skrimish battle cards and ruleset are available for reference on the sides of the table (the cards are in a bag in the top right corner, the ruleset is a PDF in the bottom right).
+
+## Switching colors causes problems in the mod
+
+Currently we would recommend you do *not* do this, there are known bugs that are difficult to address.
+
+Instead, consider figuring out who is blue/red player prior to starting the match, and choose sides accordingly.
+
+## Something does not work in VR
+
+We don't have access to a VR headset to implement this properly. 
+
+Feel free to [reach out](#how-may-i-contact-you) if you can gift us one!
+
+## I am able to create a list that is not legal
+
+We are unable to completely guarantee that lists created are legal, as rules are constantly changing, and some users will want to create non-competitive lists for a variety of reasons (scenarios, testing, etc). The best way to do this is use [one][1] [of][2] [the][3] [many][4] list builders out there, and try to help them out a 🍺 or ☕ if you can afford to do so.
+
+[1]: https://legion-hq.herokuapp.com/
+[2]: https://tabletopadmiral.com/legion/empire/c08
+[3]: https://github.com/BSData/star-wars-legion
+[4]: http://prophetstudios.com/mobile-apps/legion-army-list-builder/
+
+## The point total does not include discounts
+
+Discounts such as the `JT-12 Jetpack` on `Clone Captain Rex`, or `Jyn's SE-14 Blaster` are not implemented.
+
+See [I am able to create a list that is not legal](#i-am-able-to-create-a-list-that-is-not-legal) for details.
+
+## Some cards seem out of date (points, errata, etc)
+
+We don't have the resources to continuously scan/photoshop cards as they are changed.
+
+If you have an alternative card that is correct or can get one please [reach out to us](#how-may-i-contact-you).
+
+## How may I contact you?
+
+If you're feeling up to it, [file an issue](https://github.com/swlegion/tts/issues). Another option is using the `#tts-bugs-and-feature-requests` channel on [discord.gg/theswlegion](https://discord.gg/theswlegion).
