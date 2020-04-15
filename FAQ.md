@@ -1,10 +1,10 @@
 # Frequently Asked Questions
 
-## How do I play in Skrimish mode?
+## How do I play in Skirmish mode?
 
-We don't currently have a fully supported Skrimish mode.
+We don't currently have a fully supported Skirmish mode.
 
-You can [turn on the grid](http://berserk-games.com/knowledgebase/setting-up-grids/) to make it easy to visualize a `3x3` play space on an existing mat, and the Skrimish battle cards and ruleset are available for reference on the sides of the table (the cards are in a bag in the top right corner, the ruleset is a PDF in the bottom right).
+You can [turn on the grid](http://berserk-games.com/knowledgebase/setting-up-grids/) to make it easy to visualize a `3x3` play space on an existing mat, and the Skirmish battle cards and ruleset are available for reference on the sides of the table (the cards are in a bag in the top right corner, the ruleset is a PDF in the bottom right).
 
 ## Switching colors causes problems in the mod
 
