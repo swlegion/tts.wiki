@@ -39,6 +39,10 @@ We don't have the resources to continuously acquire cards as they are changed.
 
 If you have an alternative card that is correct or can get one please [reach out to us](#how-may-i-contact-you).
 
+## Clearing the TTS Cache
+
+In TTS, Menu > Configuration and un-check "Mod Caching", then reload the mod this will re-download all assets from the internet instead of the cache folder. Re-check "Mod Chaching" when done.
+
 ## How may I contact you?
 
 If you're feeling up to it, [file an issue](https://github.com/swlegion/tts/issues). Another option is using the `#tts-bugs-and-feature-requests` channel on [discord.gg/theswlegion](https://discord.gg/theswlegion).
