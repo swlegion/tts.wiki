@@ -6,6 +6,16 @@ We don't currently have a fully supported Skirmish mode or any `3x3` maps.
 
 You can [turn on the grid](http://berserk-games.com/knowledgebase/setting-up-grids/) to make it easy to visualize a `3x3` play space on an existing mat, and the Skirmish battle cards and ruleset are available for reference on the sides of the table (the cards are in a bag in the top right corner, the ruleset is a PDF in the bottom right).
 
+## When is `X` coming to the mod?
+
+Tomorrow. Next Week. Never.
+
+In reality, we don't have dedicated staffing to this project - we are entirely unpaid volunteers, and it can take a surprising amount of time to find a combination of scanned cards (or photoshop temporary stand-ins), models, and encode the data into the mod, test the mod, and release it to the general public. In addition, there is fairly significant but not obvious technical debt that can make otherwise trivial looking changes (like adding another unit) take a long time.
+
+The best way you can get your favorite unit or upgrade in the mod is to volunteer and provide scans (or photoshopped mocks) and/or 3D models for us to use.
+
+The next best way is to be patient, continuously asking _when is X coming_ has no impact on the date.
+
 ## Switching colors causes problems in the mod
 
 Currently we would recommend you do *not* do this, there are known bugs that are difficult to address.
