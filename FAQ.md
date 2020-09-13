@@ -49,6 +49,12 @@ We don't have the resources to continuously acquire cards as they are changed.
 
 If you have an alternative card that is correct or can get one please [reach out to us](#how-may-i-contact-you).
 
+## Some maps have asset errors
+
+tl;dr: We lack the capability to find and restore maps or assets that have broken URLs.
+
+Maps that were originally contributed to the mod often have URLs hosted by 3rd parties that are removed or taken down. Tabletop Simulator does not have the capability for us to track and restore these. We recommend instead finding and using map packs that are updated such as [Invader League Season 5](https://steamcommunity.com/sharedfiles/filedetails/?id=2068525979).
+
 ## Clearing the TTS Cache
 
 In TTS, Menu > Configuration and un-check "Mod Caching", then reload the mod this will re-download all assets from the internet instead of the cache folder. Re-check "Mod Chaching" when done.
