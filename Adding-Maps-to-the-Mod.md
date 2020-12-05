@@ -1,8 +1,57 @@
 Creating and adding maps to the mod is very simple and fun to do. You do not need any other apps or knowledge to do this, just lots of creativity!
 
+### Adding maps into the mod
+
+Once you've finished or updated amap and saved it to its cartridge, you can suggest it as a "featured map".
+
+1. Right click your map cartridge, and click "Save Object":
+
+![Save Object](https://user-images.githubusercontent.com/168174/101266426-98a03d80-3703-11eb-84b6-6d122c4b9b86.png)
+
+2. Find your `Saved Objects` folder on your PC and **copy that path into your clipboard.** 
+
+> For Windows users, this path is usually:
+>
+> ```
+> C:\Users\YOURNAME\Documents\My Games\Tabletop Simulator\Saves\Saved Objects
+> ```
+
+3. Navigate to `Modding` > `Cloud Manager` in Tabletop Simulator
+
+![Modding](https://user-images.githubusercontent.com/168174/101266471-f5035d00-3703-11eb-84f9-aead39bf9482.png)
+![Cloud Manager Menu](https://user-images.githubusercontent.com/168174/101266476-00568880-3704-11eb-88b3-66def2ddf0a9.png)
+
+4. Find a folder you'd like to store it in (or use the root folder), and click "Upload Local File":
+
+![Upload Local File](https://user-images.githubusercontent.com/168174/101266495-1c5a2a00-3704-11eb-89ea-14039c3b48aa.png)
+
+5. Paste your `Saved Objects` folder, find the object you saved, and upload it. Then copy the URL of the saved object:
+
+![Saved Map](https://user-images.githubusercontent.com/168174/101266518-3eec4300-3704-11eb-92f6-ccbef6e899dd.png)
+
+> For example, the URL will look something like:
+> `http://cloud-3.steamusercontent.com/ugc/1646592601245347987/AC056D4619E1FD0C94DFDFC7602C5336BB1FCBD3/`
+
+6. You can then [propose an edit to our `maps.json` file][propose-edit]
+
+> ```
+>   {
+>     "name": "Tatooine: \"Scum and Villainy\"",
+>     "url": "http://cloud-3.steamusercontent.com/ugc/1646592601245347987/AC056D4619E1FD0C94DFDFC7602C5336BB1FCBD3/"
+>   }
+> ```
+
+---
+
+**Once we've accepted your change**, it will _automatically_ appear in the "Featured Maps" list in the mod without any other updates necessary.
+
+[propose-edit]: https://github.com/swlegion/tts-map-catalog/edit/main/maps.json
+
 ### Custom texture maps
 
-In the mod menu, navigate to maps > custom > custom texture to load up the custom texture map. If you so choose, you can use any of the other prebuilt texture maps in there.
+In the mod menu, navigate to Maps > Custom > Custom Texture to load up a custom texture map.
+
+If you so choose, you can use any of the other prebuilt texture maps in there.
 
 ![](https://i.imgur.com/RgLnl3H.png)
 You'll see a luke skywalker model on the bottom left of the map. Upload your custom texture battlefield image to any online image hosting website, then paste the image file (jpg or png) into the field. Press the change battlefield image button. Then right click luke and change its tint to your desired base tint and press set base tint color. You can now delete the luke skywalker mini.
@@ -11,17 +60,4 @@ You'll see a luke skywalker model on the bottom left of the map. Upload your cus
 You can now start building your map. Simply grab the grey bag from the top right corner and use any of the terrain pieces in there. You can right click the terrain pieces to set custom descriptions for the terrain if you so desire. Lock all your terrain to keep them in place.
 
 Once you're done simply save the map with the save map function the mod menu and a cartridge containing the map will appear in the map loader.
-
-### Adding maps into the mod
-
-Once you've finished the map and saved it to its cartridge, you can add it into the mod itself. First select the move gizmo in the left toolbar.
-
-![](https://i.imgur.com/FEzLbAr.png)
-Then click on the TV screen and move it to the side.
-
-![](https://i.imgur.com/aJF8jB3.jpg)
-There you'll find various cartridges. Find the one labelled "Tournament Maps" or "Standard Maps" and simply add your newly saved map cartridge to it!
-
-Slide the TV back into its original place and you're done!
-
 
