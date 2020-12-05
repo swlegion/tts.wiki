@@ -2,6 +2,8 @@ Creating and adding maps to the mod is very simple and fun to do. You do not nee
 
 ### Adding maps into the mod
 
+![Featured Maps](https://user-images.githubusercontent.com/168174/101266601-1a449b00-3705-11eb-8d33-ddc7b952dae3.png)
+
 Once you've finished or updated amap and saved it to its cartridge, you can suggest it as a "featured map".
 
 1. Right click your map cartridge, and click "Save Object":
