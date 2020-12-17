@@ -26,6 +26,12 @@ Then you will [clone][CLONE] a copy to your local PC. You will then be editing t
 [FORK]: https://help.github.com/en/github/getting-started-with-github/fork-a-repo
 [CLONE]: https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository
 
+After cloning the repository, run the following command to install all the required Node packages on your system:
+
+```bash
+$ npm install
+```
+
 # Making Edits
 
 The mod is stored in a fairly complicated [JSON Format](https://github.com/swlegion/tts/wiki/Save-File-Format), that is non-intuitive to edit directly (it is possible, but highly recommended against). Depending on whether you are editing _scripting_, _assets_, or _both_, you will edit a few different ways. Ultimately the change will be folded back into the JSON file.
