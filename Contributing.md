@@ -114,14 +114,7 @@ The workflow advice below mirrors [GitHub's own guide](https://help.github.com/e
 
    **Note:** _A branch should have one purpose. For example, "Fix bug X," or "Add feature Y". Multiple unrelated fixes and/or features should be isolated into separate branches._
 
-   If you're working on a bug fix, create your branch from the oldest **supported** main release branch that contains the bug. See [Which Branch?](https://github.com/swlegion/tts/wiki/which-branch)
-
-   ```
-   git fetch upstream
-   git checkout -b fix-broken-thing upstream/release-x
-   ```
-    
-   If you're working on a feature (such as adding a newly-released unit), create your branch from the master branch.
+   Create your working branch from the master branch.
    
    ```
    git fetch upstream
