@@ -101,7 +101,7 @@ The workflow advice below mirrors [GitHub's own guide](https://help.github.com/e
 **3. Add swlegion/tts as a git remote**
 
    ```
-   git remote add origin https://github.com/swlegion/tts.git
+   git remote add upstream https://github.com/swlegion/tts.git
    ```
 
 **4. Create new branch in your clone**
@@ -111,15 +111,15 @@ The workflow advice below mirrors [GitHub's own guide](https://help.github.com/e
    If you're working on a bug fix, create your branch from the oldest **supported** main release branch that contains the bug. See [Which Branch?](https://github.com/swlegion/tts/wiki/which-branch)
 
    ```
-   git fetch origin
-   git checkout -b fix-broken-thing origin/release-x
+   git fetch upstream
+   git checkout -b fix-broken-thing upstream/release-x
    ```
     
-   If you're working on a feature, create your branch from the develop branch.
+   If you're working on a feature (such as adding a newly-released unit), create your branch from the master branch.
    
    ```
-   git fetch origin
-   git checkout -b add-cool-feature origin/develop
+   git fetch upstream
+   git checkout -b add-cool-feature upstream/master
    ```
 
 **5. Edit and commit changes to your branch**
