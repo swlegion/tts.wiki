@@ -34,7 +34,7 @@ Once you've finished or updated amap and saved it to its cartridge, you can sugg
 > For example, the URL will look something like:
 > `http://cloud-3.steamusercontent.com/ugc/1646592601245347987/AC056D4619E1FD0C94DFDFC7602C5336BB1FCBD3/`
 
-6. You can then [propose an edit to our `maps.json` file][propose-edit]
+6. You can then [propose an edit to one of our categories of `maps.json` files][propose-edit]
 
 > ```
 >   {
@@ -47,7 +47,7 @@ Once you've finished or updated amap and saved it to its cartridge, you can sugg
 
 **Once we've accepted your change**, it will _automatically_ appear in the "Featured Maps" list in the mod without any other updates necessary.
 
-[propose-edit]: https://github.com/swlegion/tts-map-catalog/edit/main/maps.json
+[propose-edit]: https://github.com/swlegion/tts/blob/master/contrib/maps/competitive.json
 
 ### Custom texture maps
 
