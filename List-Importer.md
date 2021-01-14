@@ -58,9 +58,9 @@ The following is an example of JSON text that will successfully import into the 
 > 🚧 Under Construction: this feature does not  work yet.
 ```json
 {
-  "pts": 332,
+  "points": 332,
   "armyFaction": "rebel",
-  "commandCards": ["Ambush", "Son of Skywalker", "Push", "My Ally is the Force", "Assault", "Return of the Jedi", "Standing Orders"],
+  "commandCards": ["ambush", "son_of_skywalker", "push", "my_ally_is_the_force", "assault", "return of the jedi", "standing_orders"],
   "units": [
     { "unitName": "luke_skywalker_hero_of_the_rebellion", "upgrades": ["force_push", "recon_intel"] },
     { "unitName": "rebel_troopers", "upgrades": ["z_6_trooper"] },
