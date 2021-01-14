@@ -1,0 +1,71 @@
+🚧 **Under Construction:** This is an experimental, work-in-progress feature. The information on this page is subject to breaking changes until a stable version is released. 🚧
+
+## List Data Format
+The mod supports importing lists from external list builders that conform to the following JSON schema:
+```json
+{
+  "pts": { "type": "integer" },
+  "armyFaction": {
+    "type": "string",
+    "pattern": "^rebel|imperial|separatist|republic$"
+  },
+  "commandCards": {
+    "type": "array",
+    "items": { "type": "string" }
+  },
+  "units": {
+    "type": "object",
+    "properties": {
+      "unitName": { "type": "string" },
+      "upgrades": { "type": "array", "items": { "type": "string" } }
+    }
+  },
+  "battlefieldDeck": {
+    "type": "object",
+    "properties": {
+      "conditions": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 },
+      "deployment": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 },
+      "objective": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 }
+    }
+  }
+}
+```
+
+## Unit and Upgrade Naming Convention
+All unit and upgrade names used in the `unitName` and `upgrades` fields must conform to these rules:
+* Match the title exactly as it appears on FFG's cards
+* Units that have a subtitle must concatenate that subtitle
+* The string must be formatted in snake_case
+
+Examples:
+* Commander Luke => `"luke_skywalker_hero_of_the_rebellion"`
+* Operative Luke => `"luke_skywalker_jedi_knight"`
+* Jyn's SE-14 Blaster => `"jyns_se_14_blaster"`
+* Rebel Commandos => `"rebel_commandos"`
+* Rebel Commandos Strike Team => `"rebel_commandos_strike_team"`
+
+Counterparts should be modeled as separate units, rather than as components of another unit.
+
+NOTE: *Names for Reconfigure or flip-able cards? Which side should they use? Maybe we enumerate all of these specifically?*
+
+### Example List
+The following is an example of JSON text that will successfully import into the mod:
+> 🚧 Under Construction: this feature does not  work yet.
+```json
+{
+  "pts": 332,
+  "armyFaction": "rebel",
+  "commandCards": ["Ambush", "Son of Skywalker", "Push", "My Ally is the Force", "Assault", "Return of the Jedi", "Standing Orders"],
+  "units": [
+    { "unitName": "luke_skywalker_hero_of_the_rebellion", "upgrades": ["force_push", "recon_intel"] },
+    { "unitName": "rebel_troopers", "upgrades": ["z_6_trooper"] },
+    { "unitName": "rebel_troopers", "upgrades": ["z_6_trooper"] },
+    { "unitName": "rebel_troopers", "upgrades": [] }
+  ],
+  "battlefieldDeck": {
+    "conditions": ["clear_conditions", "hostile_environment", "limited_visibility", "minefield"],
+    "deployment": ["advanced_positions", "battlelines", "major_offensive", "hemmed_in"],
+    "objective": ["breakthrough", "intercept_the_transmissions", "key_positions", "recover_the_supplies"]
+  }
+}
+```
