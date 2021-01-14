@@ -32,15 +32,20 @@ The mod supports importing lists from external list builders that conform to the
 ```
 
 ## Unit and Upgrade Naming Convention
-All unit and upgrade names used in the `unitName` and `upgrades` fields must conform to these rules:
+All card names must conform to these rules:
 * Match the title exactly as it appears on FFG's cards
 * Units that have a subtitle must concatenate that subtitle
-* The string must be formatted in snake_case
+* The string must be formatted as snake_case with the following rules:
+  * Lower case, snake case
+  * Spaces are converted to _
+  * No more than one _ in a row, more than 1 is de-duplicated into 1
+  * No leading or trailing _'s
+  * All punctuation is removed (:, ', -)
 
 Examples:
 * Commander Luke => `"luke_skywalker_hero_of_the_rebellion"`
 * Operative Luke => `"luke_skywalker_jedi_knight"`
-* Jyn's SE-14 Blaster => `"jyns_se_14_blaster"`
+* Jyn's SE-14 Blaster => `"jyns_se14_blaster"`
 * Rebel Commandos => `"rebel_commandos"`
 * Rebel Commandos Strike Team => `"rebel_commandos_strike_team"`
 
