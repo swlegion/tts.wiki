@@ -2,9 +2,13 @@
 
 ## How do I play in Skirmish mode?
 
-We don't currently have a fully supported Skirmish mode or any `3x3` maps.
+We don't currently have a fully supported Skirmish mode; though the _beta_ mod has some `3x3` maps:
 
-You can [turn on the grid](http://berserk-games.com/knowledgebase/setting-up-grids/) to make it easy to visualize a `3x3` play space on an existing mat, and the Skirmish battle cards and ruleset are available for reference on the sides of the table (the cards are in a bag in the top right corner, the ruleset is a PDF in the bottom right).
+![Featured > Skirmish](https://user-images.githubusercontent.com/168174/104960066-5f0c5480-5988-11eb-9213-bcb0f669775f.png)
+
+You can [turn on the grid](http://berserk-games.com/knowledgebase/setting-up-grids/) to make it easy to visualize a `3x3` play space on an existing mat, and the Skirmish battle cards and ruleset are available for reference on the sides of the table (the cards are in a bag in the top right corner, the ruleset is a PDF in the bottom right):
+
+![Location of Cards](https://user-images.githubusercontent.com/168174/104960127-79dec900-5988-11eb-8f77-6349bb7bda00.png)
 
 ## When is `X` coming to the mod?
 
