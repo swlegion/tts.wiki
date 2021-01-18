@@ -37,6 +37,8 @@ We are unable to completely guarantee that lists created are legal, as rules are
 [3]: https://github.com/BSData/star-wars-legion
 [4]: http://prophetstudios.com/mobile-apps/legion-army-list-builder/
 
+Due to this, **we don't accept bug issues about points** and encourage sending a pull/change request instead.
+
 ## The point total does not include discounts
 
 Discounts such as the `JT-12 Jetpack` on `Clone Captain Rex`, or `Jyn's SE-14 Blaster` are not implemented.
