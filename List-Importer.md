@@ -4,7 +4,7 @@
 The mod supports importing lists from external list builders that conform to the following JSON schema:
 ```json
 {
-  "pts": { "type": "integer" },
+  "points": { "type": "integer" },
   "armyFaction": {
     "type": "string",
     "pattern": "^rebel|imperial|separatist|republic$"
