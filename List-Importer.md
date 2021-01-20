@@ -21,7 +21,7 @@ The mod supports importing lists from external list builders that conform to the
     "type": "object",
     "properties": {
       "unitName": { "type": "string" },
-      "upgrades": { "type": "array", "items": { "type": "string" } }
+      "upgrades": { "type": "array", "items": { "type": "string" } },
       "loadout": { "type": "array", "items": { "type": "string" } }
     }
   },
