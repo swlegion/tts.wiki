@@ -22,6 +22,7 @@ The mod supports importing lists from external list builders that conform to the
     "properties": {
       "unitName": { "type": "string" },
       "upgrades": { "type": "array", "items": { "type": "string" } }
+      "loadout": { "type": "array", "items": { "type": "string" } }
     }
   },
   "battlefieldDeck": {
@@ -48,11 +49,11 @@ Examples:
 * Mandalorians => `"Mandalorian Resistance"`
 * Clan Wren => `"Mandalorian Resistance Clan Wren"`
 
-NOTE: *Names for Reconfigure or flip-able cards? Which side should they use? Maybe we enumerate all of these specifically?*
+WIP NOTE: *Names for Reconfigure or flip-able cards? Which side should they use? Maybe we enumerate all of these specifically?*
 
 ## Additional Notes
 * If the list includes Counterparts, they should be included as separate units.
-* Units with Loadout should list all upgrades as a single, flat array.
+* Units with Loadout should list the set-aside upgrades in a separate array from the primary upgrades.
 
 ## Example List
 The following is an example of JSON text that will successfully import into the mod:
@@ -65,10 +66,10 @@ The following is an example of JSON text that will successfully import into the 
   "contingencies": [],
   "units": [
     { "unitName": "Luke Skywalker Hero of the Rebellion", "upgrades": ["Force Push", "Recon Intel"] },
-    { "unitName": "Cassian Andor Capable Intelligence Agent", "upgrades": ["Offensive Push", "Situational Awareness", "Duck and Cover", "Tenacity"] },
-    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
-    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
-    { "unitName": "Rebel Troopers", "upgrades": [] },
+    { "unitName": "Cassian Andor Capable Intelligence Agent", "upgrades": ["Offensive Push", "Duck and Cover"], "loadout": ["Situational Awareness", "Tenacity"] },
+    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
+    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
+    { "unitName": "Rebel Troopers", "upgrades": [], "loadout": [] },
   ],
   "battlefieldDeck": {
     "conditions": ["Clear Conditions", "Hostile Environment", "Limited Visibility", "Minefield"],
