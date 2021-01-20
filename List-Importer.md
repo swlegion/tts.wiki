@@ -13,6 +13,10 @@ The mod supports importing lists from external list builders that conform to the
     "type": "array",
     "items": { "type": "string" }
   },
+  "contingencies": {
+    "type": "array",
+    "items": { "type": "string" }
+  },
   "units": {
     "type": "object",
     "properties": {
@@ -33,44 +37,43 @@ The mod supports importing lists from external list builders that conform to the
 
 ## Unit and Upgrade Naming Convention
 All card names must conform to these rules:
-* Match the title exactly as it appears on FFG's cards
+* The string must match the title exactly as it appears on FFG's cards
 * Units that have a subtitle must concatenate that subtitle
-* The string must be formatted as snake_case with the following rules:
-  * Lower case, snake case
-  * Spaces are converted to _
-  * No more than one _ in a row, more than 1 is de-duplicated into 1
-  * No leading or trailing _'s
-  * All punctuation is removed (:, ', -)
 
 Examples:
-* Commander Luke => `"luke_skywalker_hero_of_the_rebellion"`
-* Operative Luke => `"luke_skywalker_jedi_knight"`
-* Jyn's SE-14 Blaster => `"jyns_se14_blaster"`
-* Rebel Commandos => `"rebel_commandos"`
-* Rebel Commandos Strike Team => `"rebel_commandos_strike_team"`
-
-Counterparts should be modeled as separate units, rather than as components of another unit.
+* Commander Luke => `"Luke Skywalker Hero of the Rebellion"`
+* Operative Luke => `"Luke Skywalker Jedi Knight"`
+* Rebel Commandos (full-size unit) => `"Rebel Commandos"`
+* Rebel Commandos (strike team) => `"Rebel Commandos Strike Team"`
+* Mandalorians => `"Mandalorian Resistance"`
+* Clan Wren => `"Mandalorian Resistance Clan Wren"`
 
 NOTE: *Names for Reconfigure or flip-able cards? Which side should they use? Maybe we enumerate all of these specifically?*
 
-### Example List
+## Additional Notes
+* If the list includes Counterparts, they should be included as separate units.
+* Units with Loadout should list all upgrades as a single, flat array.
+
+## Example List
 The following is an example of JSON text that will successfully import into the mod:
 > 🚧 Under Construction: this feature does not  work yet.
 ```json
 {
-  "points": 332,
+  "points": 430,
   "armyFaction": "rebel",
-  "commandCards": ["ambush", "son_of_skywalker", "push", "my_ally_is_the_force", "assault", "return of the jedi", "standing_orders"],
+  "commandCards": ["Ambush", "Son of Skywalker", "Push", "My Ally is the Force", "Assault", "Return of the Jedi", "Standing Orders"],
+  "contingencies": [],
   "units": [
-    { "unitName": "luke_skywalker_hero_of_the_rebellion", "upgrades": ["force_push", "recon_intel"] },
-    { "unitName": "rebel_troopers", "upgrades": ["z_6_trooper"] },
-    { "unitName": "rebel_troopers", "upgrades": ["z_6_trooper"] },
-    { "unitName": "rebel_troopers", "upgrades": [] }
+    { "unitName": "Luke Skywalker Hero of the Rebellion", "upgrades": ["Force Push", "Recon Intel"] },
+    { "unitName": "Cassian Andor Capable Intelligence Agent", "upgrades": ["Offensive Push", "Situational Awareness", "Duck and Cover", "Tenacity"] },
+    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
+    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
+    { "unitName": "Rebel Troopers", "upgrades": [] },
   ],
   "battlefieldDeck": {
-    "conditions": ["clear_conditions", "hostile_environment", "limited_visibility", "minefield"],
-    "deployment": ["advanced_positions", "battlelines", "major_offensive", "hemmed_in"],
-    "objective": ["breakthrough", "intercept_the_transmissions", "key_positions", "recover_the_supplies"]
+    "conditions": ["Clear Conditions", "Hostile Environment", "Limited Visibility", "Minefield"],
+    "deployment": ["Advanced Positions", "Battlelines", "Major Offensive", "Hemmed In"],
+    "objective": ["Breakthrough", "Intercept the Transmissions", "Key Positions", "Recover the Supplies"]
   }
 }
 ```
