@@ -20,7 +20,7 @@ The mod supports importing lists from external list builders that conform to the
   "units": {
     "type": "object",
     "properties": {
-      "unitName": { "type": "string" },
+      "name": { "type": "string" },
       "upgrades": { "type": "array", "items": { "type": "string" } },
       "loadout": { "type": "array", "items": { "type": "string" } }
     }
@@ -65,11 +65,11 @@ The following is an example of JSON text that will successfully import into the 
   "commandCards": ["Ambush", "Son of Skywalker", "Push", "My Ally is the Force", "Assault", "Return of the Jedi", "Standing Orders"],
   "contingencies": [],
   "units": [
-    { "unitName": "Luke Skywalker Hero of the Rebellion", "upgrades": ["Force Push", "Recon Intel"] },
-    { "unitName": "Cassian Andor Capable Intelligence Agent", "upgrades": ["Offensive Push", "Duck and Cover"], "loadout": ["Situational Awareness", "Tenacity"] },
-    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
-    { "unitName": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
-    { "unitName": "Rebel Troopers", "upgrades": [], "loadout": [] },
+    { "name": "Luke Skywalker Hero of the Rebellion", "upgrades": ["Force Push", "Recon Intel"] },
+    { "name": "Cassian Andor Capable Intelligence Agent", "upgrades": ["Offensive Push", "Duck and Cover"], "loadout": ["Situational Awareness", "Tenacity"] },
+    { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
+    { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
+    { "name": "Rebel Troopers", "upgrades": [], "loadout": [] },
   ],
   "battlefieldDeck": {
     "conditions": ["Clear Conditions", "Hostile Environment", "Limited Visibility", "Minefield"],
