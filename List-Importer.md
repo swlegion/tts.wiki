@@ -52,7 +52,7 @@ Examples:
 WIP NOTE: *Names for Reconfigure or flip-able cards? Which side should they use? Maybe we enumerate all of these specifically?*
 
 ## Additional Notes
-* If the list includes Counterparts, they should be included as separate units.
+* Counterparts should be included in the upgrade list of their parent unit and must follow the same naming convention shown above. (e.g., C-3PO => `"C-3PO Human Cyborg Relations"`)
 * Units with Loadout should list the set-aside upgrades in a separate array from the primary upgrades.
 
 ## Example List
