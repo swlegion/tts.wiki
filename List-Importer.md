@@ -49,7 +49,15 @@ Examples:
 * Mandalorians => `"Mandalorian Resistance"`
 * Clan Wren => `"Mandalorian Resistance Clan Wren"`
 
-WIP NOTE: *Names for Reconfigure or flip-able cards? Which side should they use? Maybe we enumerate all of these specifically?*
+### Flippable Upgrade Cards
+Flippable cards should use the following strings as their names:
+
+* Offensive Stance / Defensive Stance => `Offensive Stance`
+* A-180 Pistol Config / A-180 Rifle Config => `A-180 Config`
+* A-300 Short Range Config / A-300 Long Range Config => `A-300 Config`
+* A280-CFE Sniper Config / A280-CFE Pistol Config => `A280-CFE Config`
+* E11-D Grenade Launcher Config / E11-D-Focused Fire Config => `E11-D Config`
+* J-19 Bo-rifle Staff / J-19 Bo-rifle Blaster => `J-19 Bo-rifle`
 
 ## Additional Notes
 * Counterparts should be included in the upgrade list of their parent unit and must follow the same naming convention shown above. (e.g., C-3PO => `"C-3PO Human Cyborg Relations"`)
