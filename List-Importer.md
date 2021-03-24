@@ -28,9 +28,9 @@ The mod supports importing lists from external list builders that conform to the
   "battlefieldDeck": {
     "type": "object",
     "properties": {
-      "conditions": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 },
-      "deployment": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 },
-      "objective": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 }
+      "conditions": { "type": "array", "items": { "type": "string" } },
+      "deployment": { "type": "array", "items": { "type": "string" } },
+      "objective": { "type": "array", "items": { "type": "string" } }
     }
   }
 }
