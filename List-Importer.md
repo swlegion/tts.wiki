@@ -18,11 +18,14 @@ The mod supports importing lists from external list builders that conform to the
     "items": { "type": "string" }
   },
   "units": {
-    "type": "object",
-    "properties": {
-      "name": { "type": "string" },
-      "upgrades": { "type": "array", "items": { "type": "string" } },
-      "loadout": { "type": "array", "items": { "type": "string" } }
+    "type": "array",
+    "items": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "upgrades": { "type": "array", "items": { "type": "string" } },
+        "loadout": { "type": "array", "items": { "type": "string" } }
+      }
     }
   },
   "battlefieldDeck": {
