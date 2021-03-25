@@ -63,8 +63,16 @@ Flippable cards should use the following strings as their names:
 * J-19 Bo-rifle Staff / J-19 Bo-rifle Blaster => `J-19 Bo-rifle`
 
 ## Additional Notes
-* Counterparts should be included in the upgrade list of their parent unit and must follow the same naming convention shown above. (e.g., C-3PO => `"C-3PO Human Cyborg Relations"`)
-* Units with Loadout should list the set-aside upgrades in a separate array from the primary upgrades.
+
+### Counterparts
+
+* For intents of the mod, Counterparts should be added as an _upgrade_ of their parent unit
+* Naming must follow the same convention shown above (e.g. (e.g., C-3PO => `"C-3PO Human Cyborg Relations"`)
+* Upgrades attached to Counterparts should be attached as an _upgrade_ of their parent unit
+
+### Loadout
+
+* Units with Loadout should list the set-aside upgrades in a separate array (`"loadout": [...]`) from the primary `"upgrades`".
 
 ## Example List
 The following is an example of JSON text that will successfully import into the mod:
@@ -73,19 +81,53 @@ The following is an example of JSON text that will successfully import into the 
 {
   "points": 430,
   "armyFaction": "rebel",
-  "commandCards": ["Ambush", "Son of Skywalker", "Push", "My Ally is the Force", "Assault", "Return of the Jedi", "Standing Orders"],
+  "commandCards": [
+    "Ambush",
+    "Son of Skywalker",
+    "Push",
+    "My Ally is the Force",
+    "Assault",
+    "Return of the Jedi",
+    "Standing Orders"
+  ],
   "contingencies": [],
   "units": [
-    { "name": "Luke Skywalker Hero of the Rebellion", "upgrades": ["Force Push", "Recon Intel"] },
-    { "name": "Cassian Andor Capable Intelligence Agent", "upgrades": ["Offensive Push", "Duck and Cover"], "loadout": ["Situational Awareness", "Tenacity"] },
-    { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
-    { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"], "loadout": [] },
-    { "name": "Rebel Troopers", "upgrades": [], "loadout": [] },
+    {
+      "name": "Luke Skywalker Hero of the Rebellion",
+      "upgrades": ["Force Push", "Recon Intel"]
+    },
+    {
+      "name": "Cassian Andor Capable Intelligence Agent",
+      "upgrades": ["Offensive Push", "Duck and Cover"],
+      "loadout": ["Situational Awareness", "Tenacity"]
+    },
+    {
+      "name": "R2-D2 Hero of a Thousand Devices",
+      "upgrades": ["C-3PO Human Cyborg Relations"]
+    },
+    { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
+    { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
+    { "name": "Rebel Troopers", "upgrades": [] }
   ],
   "battlefieldDeck": {
-    "conditions": ["Clear Conditions", "Hostile Environment", "Limited Visibility", "Minefield"],
-    "deployment": ["Advanced Positions", "Battlelines", "Major Offensive", "Hemmed In"],
-    "objective": ["Breakthrough", "Intercept the Transmissions", "Key Positions", "Recover the Supplies"]
+    "conditions": [
+      "Clear Conditions",
+      "Hostile Environment",
+      "Limited Visibility",
+      "Minefield"
+    ],
+    "deployment": [
+      "Advanced Positions",
+      "Battlelines",
+      "Major Offensive",
+      "Hemmed In"
+    ],
+    "objective": [
+      "Breakthrough",
+      "Intercept the Transmissions",
+      "Key Positions",
+      "Recover the Supplies"
+    ]
   }
 }
 ```
