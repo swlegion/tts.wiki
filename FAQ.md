@@ -20,6 +20,12 @@ The best way you can get your favorite unit or upgrade in the mod is to voluntee
 
 The next best way is to be patient, continuously asking _when is X coming_ has no impact on the date.
 
+### Unreleased Units and Cards
+
+As of 2020-03-25, our official policy is _no_ leaked content added to the mod.
+
+That means that, unless the content comes from an official preview (or full merchandise release), it will not be added under any circumstances.
+
 ## Switching colors causes problems in the mod
 
 Currently we would recommend you do *not* do this, there are known bugs that are difficult to address.
