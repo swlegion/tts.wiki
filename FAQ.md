@@ -67,6 +67,21 @@ tl;dr: We lack the capability to find and restore maps or assets that have broke
 
 Maps that were originally contributed to the mod often have URLs hosted by 3rd parties that are removed or taken down. Tabletop Simulator does not have the capability for us to track and restore these. We recommend instead finding and using map packs that are updated such as [Invader League Season 5](https://steamcommunity.com/sharedfiles/filedetails/?id=2068525979).
 
+## What terrain objects aren't fully supported by the mod?
+
+As of TTS v13.0 importing any Custom Model using a `.png` texture causes TTS to render that Custom Model with an Unlit Cutout shader, which **does not support Projectors**.
+
+This means any Custom Model with a `.png` texture won't work for Grid Projection or Legion's Custom Deployment Zone Projectors.
+
+**How should you solve this in your maps?**
+
+1. Try using a `.jpg` texture instead (this will not support transparency, and might make your model look ugly if its not designed for this).
+2. Create a Custom `AssetBundle` for your terrain feature instead: https://kb.tabletopsimulator.com/custom-content/custom-assetbundle/
+
+You can use a Standard Cutout Shader as your material, or write a custom shader that does not IgnoreProjectors.
+
+> **NOTE**: Custom shaders require more GPU performance to draw, so don't make a map full of these things.
+
 ## Clearing the TTS Cache
 
 In TTS, Menu > Configuration and un-check "Mod Caching", then reload the mod this will re-download all assets from the internet instead of the cache folder. Re-check "Mod Chaching" when done.
