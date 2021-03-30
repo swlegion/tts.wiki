@@ -4,6 +4,10 @@
 The mod supports importing lists from external list builders that conform to the following JSON schema:
 ```json
 {
+  "author": {
+    "description": "What tool was used to generate this format, i.e. Tabletop Admiral or Legion HQ",
+    "type": "string"
+  },
   "points": { "type": "integer" },
   "armyFaction": {
     "type": "string",
@@ -79,6 +83,7 @@ The following is an example of JSON text that will successfully import into the 
 > 🚧 Under Construction: this feature does not  work yet.
 ```json
 {
+  "author": "My Favorite List Builder",
   "points": 430,
   "armyFaction": "rebel",
   "commandCards": [
