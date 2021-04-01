@@ -139,7 +139,7 @@ The following is an example of JSON text that will successfully import into the 
 
 The following is an example of a list that will spawn unrecognized placeholder cards:
 
-```
+```json
 {
   "author": "My Flawed List Builder",
   "points": 100,
