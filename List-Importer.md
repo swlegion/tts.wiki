@@ -80,7 +80,7 @@ Flippable cards should use the following strings as their names:
 
 ## Example List
 The following is an example of JSON text that will successfully import into the mod:
-> 🚧 Under Construction: this feature does not  work yet.
+
 ```json
 {
   "author": "My Favorite List Builder",
@@ -113,6 +113,46 @@ The following is an example of JSON text that will successfully import into the 
     { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
     { "name": "Rebel Troopers", "upgrades": ["Z-6 Trooper"] },
     { "name": "Rebel Troopers", "upgrades": [] }
+  ],
+  "battlefieldDeck": {
+    "conditions": [
+      "Clear Conditions",
+      "Hostile Environment",
+      "Limited Visibility",
+      "Minefield"
+    ],
+    "deployment": [
+      "Advanced Positions",
+      "Battlelines",
+      "Major Offensive",
+      "Hemmed In"
+    ],
+    "objective": [
+      "Breakthrough",
+      "Intercept the Transmissions",
+      "Key Positions",
+      "Recover the Supplies"
+    ]
+  }
+}
+```
+
+The following is an example of a list that will spawn unrecognized placeholder cards:
+
+```
+{
+  "author": "My Flawed List Builder",
+  "points": 100,
+  "armyFaction": "rebel",
+  "commandCards": [
+    "GONK GONK GONK!"
+  ],
+  "contingencies": [],
+  "units": [
+    {
+      "name": "GONK Droid",
+      "upgrades": ["Big Booma"]
+    }
   ],
   "battlefieldDeck": {
     "conditions": [
