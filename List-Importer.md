@@ -146,15 +146,15 @@ The following is an example of a list using the `loadout` mechanic:
 
 ```json
 {
-  "author":"Demo",
-  "points":152,
-  "armyFaction":"imperial",
-  "commandCards":[],
-  "contingencies":[],
-  "units":[
+  "author": "Legion HQ",
+  "points": 152,
+  "armyFaction": "imperial",
+  "commandCards": [],
+  "contingencies": [],
+  "units": [
     {
-      "name":"Iden Versio Inferno Squad Leader",
-      "upgrades":[
+      "name": "Iden Versio Inferno Squad Leader",
+      "upgrades": [
         "Offensive Push",
         "Overwatch",
         "Ascension Cables",
@@ -162,7 +162,7 @@ The following is an example of a list using the `loadout` mechanic:
         "Iden's ID10 Seeker Droid Droid",
         "HQ Uplink"
       ],
-      "loadout":[
+      "loadout": [
         "Situational Awareness",
         "Recon Intel",
         "Iden's DLT-20A Rifle",
@@ -170,10 +170,10 @@ The following is an example of a list using the `loadout` mechanic:
       ]
     }
   ],
-  "battlefieldDeck":{
-    "conditions":[],
-    "deployment":[],
-    "objective":[]
+  "battlefieldDeck": {
+    "conditions": [],
+    "deployment": [],
+    "objective": []
   }
 }
 ```
