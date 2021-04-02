@@ -83,6 +83,7 @@ Flippable cards should use the following strings as their names:
 * Units with the Flawed keyword should include their flaw card in the unit's `upgrades` list.
 
 ## Example List
+
 The following is an example of JSON text that will successfully import into the mod:
 
 ```json
@@ -137,6 +138,42 @@ The following is an example of JSON text that will successfully import into the 
       "Key Positions",
       "Recover the Supplies"
     ]
+  }
+}
+```
+
+The following is an example of a list using the `loadout` mechanic:
+
+```json
+{
+  "author":"Demo",
+  "points":152,
+  "armyFaction":"imperial",
+  "commandCards":[],
+  "contingencies":[],
+  "units":[
+    {
+      "name":"Iden Versio Inferno Squad Leader",
+      "upgrades":[
+        "Offensive Push",
+        "Overwatch",
+        "Ascension Cables",
+        "Iden's TL-50 Repeater",
+        "Iden's ID10 Seeker Droid Droid",
+        "HQ Uplink"
+      ],
+      "loadout":[
+        "Situational Awareness",
+        "Recon Intel",
+        "Iden's DLT-20A Rifle",
+        "Comms Relay"
+      ]
+    }
+  ],
+  "battlefieldDeck":{
+    "conditions":[],
+    "deployment":[],
+    "objective":[]
   }
 }
 ```
