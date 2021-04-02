@@ -78,6 +78,10 @@ Flippable cards should use the following strings as their names:
 
 * Units with Loadout should list the set-aside upgrades in a separate array (`"loadout": [...]`) from the primary `"upgrades`".
 
+### Flawed
+
+* Units with the Flawed keyword should include their flaw card in the unit's `upgrades` list.
+
 ## Example List
 The following is an example of JSON text that will successfully import into the mod:
 
