@@ -152,13 +152,15 @@ UnitClass:create({
 ```
 
 ### Command cards
-If this unit has command cards, add an entry to `includes/data/ListBuilder.ttslua`
+If this unit has command cards, add an entry to `includes/data/ListBuilder.ttslua`:
 ```
-    listBuilder.commandCards["general grievous sinister cyborg"]= {
-        cards = {"Trained in Your Jedi Arts","Supreme Commander","Crush Them!"}
-    }
+listBuilder.commandCards["general grievous sinister cyborg"]= {
+  cards = {"Trained in Your Jedi Arts","Supreme Commander","Crush Them!"}
+}
 ```
 The variables in the cards field are entered in order of number of pips. The index of table must be a string composed of the unit's name and subtitle exactly as written on the official unit card, including any punctuation, preferably all lower-case.
+
+If a unit has flaw cards, do not add them here. Treat them as upgrades instead (see below).
 
 
 ### Upgrade Card info
@@ -179,10 +181,14 @@ Inside `includes/data/CardInfo.ttslua`, add an entry to the `CardInfoDB.upgradeC
 ```
 
 Valid options for `restrictions` include:
+* `alignment` - a table of alignments ('light', 'dark') that may equip this upgrade
 * `disallowedType` - a table of unit types that cannot equip this upgrade
+* `rank` - a table of unit ranks that may equip this upgrade
 * `type` - a table of unit types that that may equip this upgrade
-* `units` - a table of units that may to equip this upgrade
+* `units` - a table of units that may equip this upgrade
+* `upgradeSlot` - a table of other upgrade slots that a unit must have in order to equip this upgrade
 
+If a unit has flaw cards, they should be added here with `type = "flaw"`. Also add the card as a required upgrade in the unit info.
 ***
 
 If all the data is correctly entered, it should show up in the army builder and eligible for spawning!
