@@ -86,6 +86,10 @@ You can use a Standard Cutout Shader as your material, or write a custom shader 
 
 In TTS, Menu > Configuration and un-check "Mod Caching", then reload the mod this will re-download all assets from the internet instead of the cache folder. Re-check "Mod Chaching" when done.
 
+## Can I help you/get help doing translations of the mod to another language?
+
+No, unfortunately. We have a very small team of unpaid volunteers, and the mod makes up _thousands_ of hours of combined work. It would be non-trivial to add or support translations. Additionally, we cannot help with any sort of custom scripting or related work.
+
 ## How may I contact you?
 
 If you're feeling up to it, [file an issue](https://github.com/swlegion/tts/issues). Another option is using the `#tts-bugs-and-feature-requests` channel on [discord.gg/theswlegion](https://discord.gg/theswlegion).
