@@ -21,7 +21,10 @@ Note: This  wiki will not be a tutorial on how to use blender, a knowledge of ho
 ### Final Model Specifications
 * An .obj file with a single .jpg texture file. (NOTE: TTS imposes a 20k polygon limit on .obj files.)
 * Optionally, instead a .3dunity asset bundle exported from a Unity project that complies with [TTS's Unity requirements](https://kb.tabletopsimulator.com/custom-content/custom-assetbundle/).
+  * The base mesh should be used as the collider.
 * The base should be a separate mesh from the rest of the model. All other meshes should be parented to the base. (This ensures that the tint function within TTS works as expected.)
+* The origin of the model must be at the bottom center of the base.
+* The "front" of the model should be oriented along the -Z axis.
 
 ### General Procedure
 
