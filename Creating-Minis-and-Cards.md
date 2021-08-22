@@ -18,6 +18,13 @@ Note: This  wiki will not be a tutorial on how to use blender, a knowledge of ho
 
 ## Creating the model
 
+### Final Model Specifications
+* An .obj file with a single .jpg texture file. (NOTE: TTS imposes a 20k polygon limit on .obj files.)
+* Optionally, instead a .3dunity asset bundle exported from a Unity project that complies with [TTS's Unity requirements](https://kb.tabletopsimulator.com/custom-content/custom-assetbundle/).
+* The base should be a separate mesh from the rest of the model. All other meshes should be parented to the base. (This ensures that the tint function within TTS works as expected.)
+
+### General Procedure
+
 Most of the models in the models are 3D models found from various sources. First you would need a 3D model of the mini you want to import. In this example, we'll be using General Grievous, but the steps would be the same for any other model.
 
 You'll need a 3D model of Grievous and it's UV texture file.
