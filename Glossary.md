@@ -41,7 +41,9 @@ For example, saying:
 * Do others have the issue, or just you?
 
 Instead, consider providing a _reproducible_ issue, saying:
-> "When I use the reverse option moving Tauntauns at speed 3, I get a 'WWWURL Not Found' error and a box pops up. It happens every time."
+> "When I use the reverse option moving Tauntauns at speed 3, I get a 'WWWURL Not Found' error and a box pops up."
+> 
+> "It happens every time."
 
 ## TTS
 
