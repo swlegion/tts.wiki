@@ -1,5 +1,7 @@
 Thanks to the hard work by folks over at [Legion HQ] and [Tabletop Admiral], we now support importing lists!
 
+_If you observe any issues, see [troubleshooting](https://github.com/swlegion/tts/wiki/Troubleshooting#importing-lists)._
+
 [Legion HQ]: https://legionhq.thefifthtrooper.com/
 [Tabletop Admiral]: https://tabletopadmiral.com/
 
@@ -44,5 +46,7 @@ Once you have a blob of [JSON](https://github.com/swlegion/tts/wiki/Glossary#jso
 ![Pasted Text](https://user-images.githubusercontent.com/168174/132262932-7f723bff-e14f-4b87-b403-3c562475538d.png)
 
 3. Hit "enter". Your units should auto-spawn.
+
+---
 
 If you observe any issues, see [troubleshooting](https://github.com/swlegion/tts/wiki/Troubleshooting#importing-lists).
