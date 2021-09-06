@@ -41,6 +41,9 @@ A couple of examples are/were deployment markers, range rulers, movement tools, 
 
 We're committed to supporting community-organized competitive events such as [Invader League][] and [Yavin Base Team League][].
 
+[Invader League]: https://www.invaderleague.com/
+[Yavin Base Team League]: https://yavinbase.blog/
+
 Some features we've been working on:
 * Better support for chess clocks/timed events
 * Restricting the use of too many tools (rulers) etc as required by tournament regulations
