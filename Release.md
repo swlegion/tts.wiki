@@ -6,7 +6,7 @@ The canonical ("published" or "stable") version of the mod is currently [#236195
 
 This is the version of the mod we expect players to subscribe to/download, and what most online leagues will expect players to use.
 
-**How to publish**: It can be published by anybody with access to the `swlegiondev` Steam account (please [reach out][reach_out] to a lead for access).
+**How to publish**: Use the `swlegiondev` Steam account (please [reach out][reach_out] to a lead for access).
 
 [stable]: https://steamcommunity.com/sharedfiles/filedetails/?id=2361950023
 [reach_out]: https://github.com/swlegion/tts/wiki/Contact
