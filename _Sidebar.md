@@ -5,7 +5,6 @@
 # Wiki
 
 * [Home](https://github.com/swlegion/tts/wiki)
-* [FAQ](https://github.com/swlegion/tts/wiki/FAQ)
 * [Roadmap](https://github.com/swlegion/tts/wiki/Roadmap)
 * [Glossary](https://github.com/swlegion/tts/wiki/Glossary)
 * [Chat on Discord](https://discord.gg/cckTyjFV8W)
