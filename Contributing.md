@@ -1,3 +1,7 @@
+**WARNING: This content is now out of date as of (2021-09-06) and will soon be deleted.**
+
+---
+
 Contributing to the Table Top Simulator Mod is easy, but requires some pre-installed tools, and some basic knowledge of [Table Top Simulator][TTS], of [Git][GIT] and [GitHub][GIT-HUB], and sometimes [Lua][LUA], the scripting language used by Table Top Simulator. This article goes through contributing a simple change to the Mod. You may also be interested in the [resources](#resources) section to learn more about tools used.
 
 [TTS]: https://kb.tabletopsimulator.com/
