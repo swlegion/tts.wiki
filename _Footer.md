@@ -1,1 +1,1 @@
-SWLegion.Dev • A community run organization • [Wiki](https://github.com/swlegion/tts/wiki)
+SWLegion.Dev • A Community Run Organization • [Our Philosophy](https://github.com/swlegion/tts/wiki/Our-Philosophy) • [Wiki](https://github.com/swlegion/tts/wiki)
