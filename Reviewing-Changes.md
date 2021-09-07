@@ -7,7 +7,7 @@ Scroll to the bottom, and click on **command line instructions** to reveal somet
 For example, you can run:
 
 ```bash
-git checkout -b nashjaee-fix-t21-models master
+git checkout -b nashjaee-fix-t21-models main
 git pull https://github.com/nashjaee/tts.git fix-t21-models
 ```
 
@@ -16,8 +16,8 @@ This sets your local copy to the GitHub commit.
 When you're done reviewing/trying out the changes simply run:
 
 ```bash
-# Returns to the master branch. You can also checkout another branch, of course.
-git checkout master
+# Returns to the mainbranch. You can also checkout another branch, of course.
+git checkout main
 ```
 
 It is highly preferred to always test out changes before approving.
