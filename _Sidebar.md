@@ -15,6 +15,7 @@
 ## User Guide
 
 * [Importing Lists](https://github.com/swlegion/tts/wiki/Importing-Lists)
+* [Skirmish Mode](https://github.com/swlegion/tts/wiki/Skirmish)
 * [Tutorials](https://github.com/swlegion/tts/wiki/Tutorials)
 * [Troubleshooting](https://github.com/swlegion/tts/wiki/Troubleshooting)
 
