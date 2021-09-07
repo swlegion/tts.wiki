@@ -6,7 +6,9 @@
 >
 > How should you solve this in your maps?
 > 1. Try using a `.jpg` texture instead (this will not support transparency, and might make your model look ugly if its not designed for this).
-> 2. Create a Custom `AssetBundle` for your terrain feature instead: https://kb.tabletopsimulator.com/custom-content/custom-assetbundle/.
+> 2. Create a Custom `AssetBundle` for your terrain feature instead:
+> 
+>     https://kb.tabletopsimulator.com/custom-content/custom-assetbundle/.
 >
 > You can use a Standard Cutout Shader as your material, or write a custom shader that does not IgnoreProjectors.
 >
