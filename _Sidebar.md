@@ -34,6 +34,7 @@
 * [Cards](https://github.com/swlegion/tts/wiki/Adding-Cards)
 * [Minis](https://github.com/swlegion/tts/wiki/Adding-Minis)
 * [Features](https://github.com/swlegion/tts/wiki/Adding-Features)
+* [Homebrew _(Beta)_](https://github.com/swlegion/tts/wiki/Homebrew)
 
 ### Misc
 
