@@ -43,6 +43,10 @@ The mod supports importing lists from external list builders that conform to the
 
 # Unit and Upgrade Naming Convention
 
+> **NOTE**: You can download and reference [`cards.json`][] to validate naming.
+
+[`cards.json`]: https://github.com/swlegion/tts/releases/download/latest/cards.json
+
 All card names must conform to these rules:
 * The string must match the title exactly as it appears on FFG's cards
 * Units that have a subtitle must concatenate that subtitle
