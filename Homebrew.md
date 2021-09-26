@@ -7,6 +7,10 @@ Homebrew support is **highly experimental** and subject to change, and not suppo
 
     Here is an [example file][2] that adds `Mace Windu` and some command cards for him.
 
+    > **WARNING**: New factions are currently _not supported_.
+
+    > **WARNING**: New upgrades, battle cards, and generic command cards are currently _not supported_.
+
 2. Upload it somewhere accessible publicly on the web, copy the URL
 
 3. Load the mod, and hit `Welcome > Experimental Side Load`, paste the URL, hit "Load"
