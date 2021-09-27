@@ -1,15 +1,14 @@
 Homebrew support is **highly experimental** and subject to change, and not supported by the usual stable/beta [release cycle][1].
 
+A [collection of homebrew units][3] are stored in the repo for convenience.
+
 [1]: https://github.com/swlegion/tts/wiki/Release
 [2]: https://gist.githubusercontent.com/matanlurey/335ddb7d141f538e27fe9cd2fb88a080/raw/8450a50dc567244bd0dc94524dd6c776a34746e1/add-mace-windu.json
+[3]: https://github.com/swlegion/tts/blob/main/contrib/cards/homebrew.json
 
 1. Write a `cards.json`-compatible JSON file
 
     Here is an [example file][2] that adds `Mace Windu` and some command cards for him.
-
-    > **WARNING**: New factions are currently _not supported_.
-
-    > **WARNING**: New upgrades, battle cards, and generic command cards are currently _not supported_.
 
 2. Upload it somewhere accessible publicly on the web, copy the URL
 
