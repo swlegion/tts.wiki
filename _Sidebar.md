@@ -38,5 +38,9 @@
 
 ### Other Resources
 
+* [Editing JSON Safely](https://github.com/swlegion/tts/wiki/Editing-JSON-Safely)
+
+#### Formats
+
 * [Card Set Format](https://github.com/swlegion/tts/wiki/Card-Set-Format)
 * [List Import Format](https://github.com/swlegion/tts/wiki/List-Import-Format)
