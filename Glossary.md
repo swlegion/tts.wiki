@@ -6,6 +6,9 @@ Here are some terms we use in the SWLegion TTS project, and what they mean:
 
 We use this format where possible to lower the barrier to entry for contributing collections of "things" to the mod, for example maps, cards, and more. JSON has an inherent advantage where it's possible to build tooling to simplify edits, it's possible to validate at build-time (i.e. using [JSON Schema][]), and it's even possible to download/parse the files during runtime, avoiding a full rebuild of the mod for minor changes.
 
+When editing JSON in the mod, our tools can help. See [Editing JSON Safely][].
+
+[Editing JSON Safely]: https://github.com/swlegion/tts/wiki/Editing-JSON-Safely
 [JSON]: https://www.json.org/json-en.html
 [JSON Schema]: https://github.com/swlegion/tts/tree/main/mod/schema
 
