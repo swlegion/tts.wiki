@@ -36,6 +36,7 @@
 * [Features](https://github.com/swlegion/tts/wiki/Adding-Features)
 * [Homebrew _(Beta)_](https://github.com/swlegion/tts/wiki/Homebrew)
 
-### Misc
+### Other Resources
 
+* [Card Set Format](https://github.com/swlegion/tts/wiki/Card-Set-Format)
 * [List Import Format](https://github.com/swlegion/tts/wiki/List-Import-Format)
