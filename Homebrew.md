@@ -10,6 +10,8 @@ A [collection of homebrew units][3] are stored in the repo for convenience.
 
     Here is an [example file][2] that adds `Mace Windu` and some command cards for him.
 
+    You can also learn more about the [Cards JSON format](https://github.com/swlegion/tts/wiki/Card-Set-Format).
+
 2. Upload it somewhere accessible publicly on the web, copy the URL
 
 3. Load the mod, and hit `Welcome > Experimental Side Load`, paste the URL, hit "Load"
