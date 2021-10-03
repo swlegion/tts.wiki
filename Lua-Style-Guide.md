@@ -1,6 +1,3 @@
-Lua Style Guide
----
-
 The following is a style guide, enforced by code review, for this repository.
 
 Do your best, we're not here to refuse contributions because lack of 100% compliance, but we will expect repeat contributors to understand our style.
