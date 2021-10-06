@@ -27,6 +27,7 @@
 * [Release](https://github.com/swlegion/tts/wiki/Release)
 * [Style Guide](https://github.com/swlegion/tts/wiki/Style-Guide)
 * [Reviewing Changes](https://github.com/swlegion/tts/wiki/Reviewing-Changes)
+* [Reporting Issues](https://github.com/swlegion/tts/wiki/Reporting-Issues)
 
 ### Adding Content
 
