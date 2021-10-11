@@ -33,6 +33,9 @@ The mod supports importing lists from external list builders that conform to the
   "battlefieldDeck": {
     "type": "object",
     "properties": {
+      "scenario": {
+        "enum": ["standard", "skirmish", "scenario", "community"]
+      },
       "conditions": { "type": "array", "items": { "type": "string" } },
       "deployment": { "type": "array", "items": { "type": "string" } },
       "objective": { "type": "array", "items": { "type": "string" } }
