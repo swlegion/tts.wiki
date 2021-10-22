@@ -23,7 +23,7 @@
 ### Before You Start
 
 * [Our Philosophy](https://github.com/swlegion/tts/wiki/Our-Philosophy)
-* [Understanding Our Repository](https://github.com/swlegion/tts/wiki/Understanding-Our-Repository)
+* [Our Repository](https://github.com/swlegion/tts/wiki/Understanding-Our-Repository)
 * [Release](https://github.com/swlegion/tts/wiki/Release)
 * [Style Guide](https://github.com/swlegion/tts/wiki/Style-Guide)
 * [Reviewing Changes](https://github.com/swlegion/tts/wiki/Reviewing-Changes)
@@ -40,6 +40,7 @@
 ### Other Resources
 
 * [Editing JSON Safely](https://github.com/swlegion/tts/wiki/Editing-JSON-Safely)
+* [JSON Performance](https://github.com/swlegion/tts/wiki/JSON-Performance)
 
 #### Formats
 
